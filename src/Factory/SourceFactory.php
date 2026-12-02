@@ -53,6 +53,8 @@ final class SourceFactory implements SourceFactoryInterface
                 return $this->createStan($normalizers);
             case SourceFactoryInterface::BUILTIN_SOURCE_RECTOR:
                 return $this->createRector($normalizers);
+            case SourceFactoryInterface::BUILTIN_SOURCE_STRUCTARMED:
+                return $this->createStructArmed($normalizers);
             case SourceFactoryInterface::BUILTIN_SOURCE_TWIG_CS_FIXER:
                 return $this->createTwigCsFixer($normalizers);
         }
@@ -158,6 +160,16 @@ final class SourceFactory implements SourceFactoryInterface
         $normalizers = (array) $normalizers;
         $normalizers[] = new Normalizer\PhpStanNormalizer();
         return new Source\PhpStanSource($normalizers);
+    }
+
+    /**
+     * @param iterable<NormalizerInterface> $normalizers
+     */
+    public function createStructArmed(iterable $normalizers): SourceInterface
+    {
+        $normalizers = (array) $normalizers;
+        $normalizers[] = new Normalizer\StructArmedNormalizer();
+        return new Source\StructArmedSource($normalizers);
     }
 
     /**

@@ -1,0 +1,1612 @@
+{
+    "$schema": "https://json.schemastore.org/sarif-2.1.0.json",
+    "version": "2.1.0",
+    "runs": [
+        {
+            "tool": {
+                "driver": {
+                    "name": "StructArmed",
+                    "shortDescription": {
+                        "text": "PHP architecture guards"
+                    },
+                    "fullDescription": {
+                        "text": "Configurable PHP architecture guards \u2014 define your layers and rules, then keep them enforced."
+                    },
+                    "version": "0.22.24",
+                    "semanticVersion": "0.22.24.0",
+                    "informationUri": "https://github.com/boundwize/structarmed",
+                    "rules": [
+                        {
+                            "id": "ddd.safety.application_max_complexity",
+                            "name": "ddd.safety.application_max_complexity",
+                            "helpUri": "https://boundwize.github.io/structarmed/available-rules/#ddd.safety.application_max_complexity",
+                            "properties": {
+                                "frequency": 17
+                            }
+                        },
+                        {
+                            "id": "ddd.safety.application_max_method_length",
+                            "name": "ddd.safety.application_max_method_length",
+                            "helpUri": "https://boundwize.github.io/structarmed/available-rules/#ddd.safety.application_max_method_length",
+                            "properties": {
+                                "frequency": 21
+                            }
+                        },
+                        {
+                            "id": "ddd.layer.application_not_depend_infrastructure",
+                            "name": "ddd.layer.application_not_depend_infrastructure",
+                            "helpUri": "https://boundwize.github.io/structarmed/available-rules/#ddd.layer.application_not_depend_infrastructure",
+                            "properties": {
+                                "frequency": 2
+                            }
+                        },
+                        {
+                            "id": "ddd.safety.domain_max_complexity",
+                            "name": "ddd.safety.domain_max_complexity",
+                            "helpUri": "https://boundwize.github.io/structarmed/available-rules/#ddd.safety.domain_max_complexity",
+                            "properties": {
+                                "frequency": 4
+                            }
+                        },
+                        {
+                            "id": "ddd.safety.domain_max_method_length",
+                            "name": "ddd.safety.domain_max_method_length",
+                            "helpUri": "https://boundwize.github.io/structarmed/available-rules/#ddd.safety.domain_max_method_length",
+                            "properties": {
+                                "frequency": 4
+                            }
+                        }
+                    ]
+                },
+                "extensions": [
+                    {
+                        "name": "bartlett/sarif-php-converters",
+                        "shortDescription": {
+                            "text": "StructArmed SARIF Converter"
+                        },
+                        "version": "1.9.9999999.9999999-dev"
+                    }
+                ]
+            },
+            "invocations": [
+                {
+                    "executionSuccessful": true,
+                    "commandLine": "report-converter",
+                    "arguments": [
+                        "convert",
+                        "structarmed",
+                        "--input-format=json",
+                        "--input-file=examples/structarmed/native-analysis.json",
+                        "-v"
+                    ],
+                    "workingDirectory": {
+                        "uri": "file:///shared/backups/bartlett/sarif-php-converters/"
+                    }
+                }
+            ],
+            "versionControlProvenance": [
+                {
+                    "repositoryUri": "https://github.com/llaville/sarif-php-converters",
+                    "revisionId": "29216eb4196afd24ff2ce0ae17d084d0bf4cacc2",
+                    "branch": "1.9",
+                    "revisionTag": "1.8.2-10-g29216eb",
+                    "mappedTo": {
+                        "uriBaseId": "SOURCE_ROOT"
+                    },
+                    "properties": {
+                        "versionControl.system": "git",
+                        "versionControl.version": "2.47.3"
+                    }
+                }
+            ],
+            "originalUriBaseIds": {
+                "PROJECT_ROOT": {
+                    "uri": "file:///shared/backups/bartlett/",
+                    "description": {
+                        "text": "The root directory for all project files"
+                    }
+                },
+                "SOURCE_ROOT": {
+                    "uri": "sarif-php-converters/",
+                    "uriBaseId": "PROJECT_ROOT",
+                    "description": {
+                        "text": "The root directory for this project files"
+                    }
+                }
+            },
+            "results": [
+                {
+                    "message": {
+                        "text": "Method [Bartlett\\CompatInfoDb\\Application\\Command\\Build\\BuildHandler::__invoke()] has cyclomatic complexity of 9, maximum allowed is 5"
+                    },
+                    "ruleId": "ddd.safety.application_max_complexity",
+                    "level": "error",
+                    "locations": [
+                        {
+                            "physicalLocation": {
+                                "artifactLocation": {
+                                    "uri": "../php-compatinfo-db/src/Application/Command/Build/BuildHandler.php",
+                                    "uriBaseId": "SOURCE_ROOT"
+                                },
+                                "region": {
+                                    "startLine": 49
+                                },
+                                "contextRegion": {
+                                    "startLine": 47,
+                                    "endLine": 51
+                                }
+                            }
+                        }
+                    ],
+                    "partialFingerprints": {
+                        "ddd.safety.application_max_complexity": "47caf9b19adbdb37579144cfb235a69e9f76ba9c5566abece7e3b1eaaf3a4b3f"
+                    },
+                    "properties": {
+                        "class": "Bartlett\\CompatInfoDb\\Application\\Command\\Build\\BuildHandler",
+                        "layer": "Application"
+                    }
+                },
+                {
+                    "message": {
+                        "text": "Method [Bartlett\\CompatInfoDb\\Application\\Command\\Build\\BuildHandler::__invoke()] is 69 lines long, maximum allowed is 20"
+                    },
+                    "ruleId": "ddd.safety.application_max_method_length",
+                    "level": "error",
+                    "locations": [
+                        {
+                            "physicalLocation": {
+                                "artifactLocation": {
+                                    "uri": "../php-compatinfo-db/src/Application/Command/Build/BuildHandler.php",
+                                    "uriBaseId": "SOURCE_ROOT"
+                                },
+                                "region": {
+                                    "startLine": 49
+                                },
+                                "contextRegion": {
+                                    "startLine": 47,
+                                    "endLine": 51
+                                }
+                            }
+                        }
+                    ],
+                    "partialFingerprints": {
+                        "ddd.safety.application_max_method_length": "47caf9b19adbdb37579144cfb235a69e9f76ba9c5566abece7e3b1eaaf3a4b3f"
+                    },
+                    "properties": {
+                        "class": "Bartlett\\CompatInfoDb\\Application\\Command\\Build\\BuildHandler",
+                        "layer": "Application"
+                    }
+                },
+                {
+                    "message": {
+                        "text": "Method [Bartlett\\CompatInfoDb\\Application\\Command\\Build\\BuildHandler::buildMethods()] has cyclomatic complexity of 8, maximum allowed is 5"
+                    },
+                    "ruleId": "ddd.safety.application_max_complexity",
+                    "level": "error",
+                    "locations": [
+                        {
+                            "physicalLocation": {
+                                "artifactLocation": {
+                                    "uri": "../php-compatinfo-db/src/Application/Command/Build/BuildHandler.php",
+                                    "uriBaseId": "SOURCE_ROOT"
+                                },
+                                "region": {
+                                    "startLine": 174
+                                },
+                                "contextRegion": {
+                                    "startLine": 172,
+                                    "endLine": 176
+                                }
+                            }
+                        }
+                    ],
+                    "partialFingerprints": {
+                        "ddd.safety.application_max_complexity": "47caf9b19adbdb37579144cfb235a69e9f76ba9c5566abece7e3b1eaaf3a4b3f"
+                    },
+                    "properties": {
+                        "class": "Bartlett\\CompatInfoDb\\Application\\Command\\Build\\BuildHandler",
+                        "layer": "Application"
+                    }
+                },
+                {
+                    "message": {
+                        "text": "Method [Bartlett\\CompatInfoDb\\Application\\Command\\Build\\BuildHandler::buildMethods()] is 50 lines long, maximum allowed is 20"
+                    },
+                    "ruleId": "ddd.safety.application_max_method_length",
+                    "level": "error",
+                    "locations": [
+                        {
+                            "physicalLocation": {
+                                "artifactLocation": {
+                                    "uri": "../php-compatinfo-db/src/Application/Command/Build/BuildHandler.php",
+                                    "uriBaseId": "SOURCE_ROOT"
+                                },
+                                "region": {
+                                    "startLine": 174
+                                },
+                                "contextRegion": {
+                                    "startLine": 172,
+                                    "endLine": 176
+                                }
+                            }
+                        }
+                    ],
+                    "partialFingerprints": {
+                        "ddd.safety.application_max_method_length": "47caf9b19adbdb37579144cfb235a69e9f76ba9c5566abece7e3b1eaaf3a4b3f"
+                    },
+                    "properties": {
+                        "class": "Bartlett\\CompatInfoDb\\Application\\Command\\Build\\BuildHandler",
+                        "layer": "Application"
+                    }
+                },
+                {
+                    "message": {
+                        "text": "Method [Bartlett\\CompatInfoDb\\Application\\Command\\Build\\BuildHandler::buildClassConstants()] is 22 lines long, maximum allowed is 20"
+                    },
+                    "ruleId": "ddd.safety.application_max_method_length",
+                    "level": "error",
+                    "locations": [
+                        {
+                            "physicalLocation": {
+                                "artifactLocation": {
+                                    "uri": "../php-compatinfo-db/src/Application/Command/Build/BuildHandler.php",
+                                    "uriBaseId": "SOURCE_ROOT"
+                                },
+                                "region": {
+                                    "startLine": 232
+                                },
+                                "contextRegion": {
+                                    "startLine": 230,
+                                    "endLine": 234
+                                }
+                            }
+                        }
+                    ],
+                    "partialFingerprints": {
+                        "ddd.safety.application_max_method_length": "47caf9b19adbdb37579144cfb235a69e9f76ba9c5566abece7e3b1eaaf3a4b3f"
+                    },
+                    "properties": {
+                        "class": "Bartlett\\CompatInfoDb\\Application\\Command\\Build\\BuildHandler",
+                        "layer": "Application"
+                    }
+                },
+                {
+                    "message": {
+                        "text": "Method [Bartlett\\CompatInfoDb\\Application\\Command\\Create\\CreateHandler::__invoke()] is 28 lines long, maximum allowed is 20"
+                    },
+                    "ruleId": "ddd.safety.application_max_method_length",
+                    "level": "error",
+                    "locations": [
+                        {
+                            "physicalLocation": {
+                                "artifactLocation": {
+                                    "uri": "../php-compatinfo-db/src/Application/Command/Create/CreateHandler.php",
+                                    "uriBaseId": "SOURCE_ROOT"
+                                },
+                                "region": {
+                                    "startLine": 38
+                                },
+                                "contextRegion": {
+                                    "startLine": 36,
+                                    "endLine": 40
+                                }
+                            }
+                        }
+                    ],
+                    "partialFingerprints": {
+                        "ddd.safety.application_max_method_length": "c06572eb40f75567c5ad2ddc00bbcfd72ac4278d2b4b674e1c40220bbcdf9efa"
+                    },
+                    "properties": {
+                        "class": "Bartlett\\CompatInfoDb\\Application\\Command\\Create\\CreateHandler",
+                        "layer": "Application"
+                    }
+                },
+                {
+                    "message": {
+                        "text": "Method [Bartlett\\CompatInfoDb\\Application\\Command\\Init\\InitHandler::__invoke()] has cyclomatic complexity of 6, maximum allowed is 5"
+                    },
+                    "ruleId": "ddd.safety.application_max_complexity",
+                    "level": "error",
+                    "locations": [
+                        {
+                            "physicalLocation": {
+                                "artifactLocation": {
+                                    "uri": "../php-compatinfo-db/src/Application/Command/Init/InitHandler.php",
+                                    "uriBaseId": "SOURCE_ROOT"
+                                },
+                                "region": {
+                                    "startLine": 72
+                                },
+                                "contextRegion": {
+                                    "startLine": 70,
+                                    "endLine": 74
+                                }
+                            }
+                        }
+                    ],
+                    "partialFingerprints": {
+                        "ddd.safety.application_max_complexity": "c8e00094dcc4c0e927011780757a37ea928c7bc31c3f054330d0819b964f8274"
+                    },
+                    "properties": {
+                        "class": "Bartlett\\CompatInfoDb\\Application\\Command\\Init\\InitHandler",
+                        "layer": "Application"
+                    }
+                },
+                {
+                    "message": {
+                        "text": "Method [Bartlett\\CompatInfoDb\\Application\\Command\\Init\\InitHandler::__invoke()] is 34 lines long, maximum allowed is 20"
+                    },
+                    "ruleId": "ddd.safety.application_max_method_length",
+                    "level": "error",
+                    "locations": [
+                        {
+                            "physicalLocation": {
+                                "artifactLocation": {
+                                    "uri": "../php-compatinfo-db/src/Application/Command/Init/InitHandler.php",
+                                    "uriBaseId": "SOURCE_ROOT"
+                                },
+                                "region": {
+                                    "startLine": 72
+                                },
+                                "contextRegion": {
+                                    "startLine": 70,
+                                    "endLine": 74
+                                }
+                            }
+                        }
+                    ],
+                    "partialFingerprints": {
+                        "ddd.safety.application_max_method_length": "c8e00094dcc4c0e927011780757a37ea928c7bc31c3f054330d0819b964f8274"
+                    },
+                    "properties": {
+                        "class": "Bartlett\\CompatInfoDb\\Application\\Command\\Init\\InitHandler",
+                        "layer": "Application"
+                    }
+                },
+                {
+                    "message": {
+                        "text": "Method [Bartlett\\CompatInfoDb\\Application\\Command\\Init\\InitHandler::buildDistribution()] has cyclomatic complexity of 20, maximum allowed is 5"
+                    },
+                    "ruleId": "ddd.safety.application_max_complexity",
+                    "level": "error",
+                    "locations": [
+                        {
+                            "physicalLocation": {
+                                "artifactLocation": {
+                                    "uri": "../php-compatinfo-db/src/Application/Command/Init/InitHandler.php",
+                                    "uriBaseId": "SOURCE_ROOT"
+                                },
+                                "region": {
+                                    "startLine": 110
+                                },
+                                "contextRegion": {
+                                    "startLine": 108,
+                                    "endLine": 112
+                                }
+                            }
+                        }
+                    ],
+                    "partialFingerprints": {
+                        "ddd.safety.application_max_complexity": "c8e00094dcc4c0e927011780757a37ea928c7bc31c3f054330d0819b964f8274"
+                    },
+                    "properties": {
+                        "class": "Bartlett\\CompatInfoDb\\Application\\Command\\Init\\InitHandler",
+                        "layer": "Application"
+                    }
+                },
+                {
+                    "message": {
+                        "text": "Method [Bartlett\\CompatInfoDb\\Application\\Command\\Init\\InitHandler::buildDistribution()] is 157 lines long, maximum allowed is 20"
+                    },
+                    "ruleId": "ddd.safety.application_max_method_length",
+                    "level": "error",
+                    "locations": [
+                        {
+                            "physicalLocation": {
+                                "artifactLocation": {
+                                    "uri": "../php-compatinfo-db/src/Application/Command/Init/InitHandler.php",
+                                    "uriBaseId": "SOURCE_ROOT"
+                                },
+                                "region": {
+                                    "startLine": 110
+                                },
+                                "contextRegion": {
+                                    "startLine": 108,
+                                    "endLine": 112
+                                }
+                            }
+                        }
+                    ],
+                    "partialFingerprints": {
+                        "ddd.safety.application_max_method_length": "c8e00094dcc4c0e927011780757a37ea928c7bc31c3f054330d0819b964f8274"
+                    },
+                    "properties": {
+                        "class": "Bartlett\\CompatInfoDb\\Application\\Command\\Init\\InitHandler",
+                        "layer": "Application"
+                    }
+                },
+                {
+                    "message": {
+                        "text": "Method [Bartlett\\CompatInfoDb\\Application\\Command\\Init\\InitHandler::buildExtension()] has cyclomatic complexity of 12, maximum allowed is 5"
+                    },
+                    "ruleId": "ddd.safety.application_max_complexity",
+                    "level": "error",
+                    "locations": [
+                        {
+                            "physicalLocation": {
+                                "artifactLocation": {
+                                    "uri": "../php-compatinfo-db/src/Application/Command/Init/InitHandler.php",
+                                    "uriBaseId": "SOURCE_ROOT"
+                                },
+                                "region": {
+                                    "startLine": 276
+                                },
+                                "contextRegion": {
+                                    "startLine": 274,
+                                    "endLine": 278
+                                }
+                            }
+                        }
+                    ],
+                    "partialFingerprints": {
+                        "ddd.safety.application_max_complexity": "c8e00094dcc4c0e927011780757a37ea928c7bc31c3f054330d0819b964f8274"
+                    },
+                    "properties": {
+                        "class": "Bartlett\\CompatInfoDb\\Application\\Command\\Init\\InitHandler",
+                        "layer": "Application"
+                    }
+                },
+                {
+                    "message": {
+                        "text": "Method [Bartlett\\CompatInfoDb\\Application\\Command\\Init\\InitHandler::buildExtension()] is 85 lines long, maximum allowed is 20"
+                    },
+                    "ruleId": "ddd.safety.application_max_method_length",
+                    "level": "error",
+                    "locations": [
+                        {
+                            "physicalLocation": {
+                                "artifactLocation": {
+                                    "uri": "../php-compatinfo-db/src/Application/Command/Init/InitHandler.php",
+                                    "uriBaseId": "SOURCE_ROOT"
+                                },
+                                "region": {
+                                    "startLine": 276
+                                },
+                                "contextRegion": {
+                                    "startLine": 274,
+                                    "endLine": 278
+                                }
+                            }
+                        }
+                    ],
+                    "partialFingerprints": {
+                        "ddd.safety.application_max_method_length": "c8e00094dcc4c0e927011780757a37ea928c7bc31c3f054330d0819b964f8274"
+                    },
+                    "properties": {
+                        "class": "Bartlett\\CompatInfoDb\\Application\\Command\\Init\\InitHandler",
+                        "layer": "Application"
+                    }
+                },
+                {
+                    "message": {
+                        "text": "Method [Bartlett\\CompatInfoDb\\Application\\Command\\Init\\InitHandler::useCoreReleases()] has cyclomatic complexity of 6, maximum allowed is 5"
+                    },
+                    "ruleId": "ddd.safety.application_max_complexity",
+                    "level": "error",
+                    "locations": [
+                        {
+                            "physicalLocation": {
+                                "artifactLocation": {
+                                    "uri": "../php-compatinfo-db/src/Application/Command/Init/InitHandler.php",
+                                    "uriBaseId": "SOURCE_ROOT"
+                                },
+                                "region": {
+                                    "startLine": 381
+                                },
+                                "contextRegion": {
+                                    "startLine": 379,
+                                    "endLine": 383
+                                }
+                            }
+                        }
+                    ],
+                    "partialFingerprints": {
+                        "ddd.safety.application_max_complexity": "c8e00094dcc4c0e927011780757a37ea928c7bc31c3f054330d0819b964f8274"
+                    },
+                    "properties": {
+                        "class": "Bartlett\\CompatInfoDb\\Application\\Command\\Init\\InitHandler",
+                        "layer": "Application"
+                    }
+                },
+                {
+                    "message": {
+                        "text": "Method [Bartlett\\CompatInfoDb\\Application\\Command\\Init\\InitHandler::useCoreReleases()] is 33 lines long, maximum allowed is 20"
+                    },
+                    "ruleId": "ddd.safety.application_max_method_length",
+                    "level": "error",
+                    "locations": [
+                        {
+                            "physicalLocation": {
+                                "artifactLocation": {
+                                    "uri": "../php-compatinfo-db/src/Application/Command/Init/InitHandler.php",
+                                    "uriBaseId": "SOURCE_ROOT"
+                                },
+                                "region": {
+                                    "startLine": 381
+                                },
+                                "contextRegion": {
+                                    "startLine": 379,
+                                    "endLine": 383
+                                }
+                            }
+                        }
+                    ],
+                    "partialFingerprints": {
+                        "ddd.safety.application_max_method_length": "c8e00094dcc4c0e927011780757a37ea928c7bc31c3f054330d0819b964f8274"
+                    },
+                    "properties": {
+                        "class": "Bartlett\\CompatInfoDb\\Application\\Command\\Init\\InitHandler",
+                        "layer": "Application"
+                    }
+                },
+                {
+                    "message": {
+                        "text": "Method [Bartlett\\CompatInfoDb\\Application\\Command\\Polyfill\\PolyfillHandler::__invoke()] has cyclomatic complexity of 16, maximum allowed is 5"
+                    },
+                    "ruleId": "ddd.safety.application_max_complexity",
+                    "level": "error",
+                    "locations": [
+                        {
+                            "physicalLocation": {
+                                "artifactLocation": {
+                                    "uri": "../php-compatinfo-db/src/Application/Command/Polyfill/PolyfillHandler.php",
+                                    "uriBaseId": "SOURCE_ROOT"
+                                },
+                                "region": {
+                                    "startLine": 65
+                                },
+                                "contextRegion": {
+                                    "startLine": 63,
+                                    "endLine": 67
+                                }
+                            }
+                        }
+                    ],
+                    "partialFingerprints": {
+                        "ddd.safety.application_max_complexity": "c2cb867f27030143bae9af22187ae8df7d512f8da55248b429ca880776d00d37"
+                    },
+                    "properties": {
+                        "class": "Bartlett\\CompatInfoDb\\Application\\Command\\Polyfill\\PolyfillHandler",
+                        "layer": "Application"
+                    }
+                },
+                {
+                    "message": {
+                        "text": "Method [Bartlett\\CompatInfoDb\\Application\\Command\\Polyfill\\PolyfillHandler::__invoke()] is 93 lines long, maximum allowed is 20"
+                    },
+                    "ruleId": "ddd.safety.application_max_method_length",
+                    "level": "error",
+                    "locations": [
+                        {
+                            "physicalLocation": {
+                                "artifactLocation": {
+                                    "uri": "../php-compatinfo-db/src/Application/Command/Polyfill/PolyfillHandler.php",
+                                    "uriBaseId": "SOURCE_ROOT"
+                                },
+                                "region": {
+                                    "startLine": 65
+                                },
+                                "contextRegion": {
+                                    "startLine": 63,
+                                    "endLine": 67
+                                }
+                            }
+                        }
+                    ],
+                    "partialFingerprints": {
+                        "ddd.safety.application_max_method_length": "c2cb867f27030143bae9af22187ae8df7d512f8da55248b429ca880776d00d37"
+                    },
+                    "properties": {
+                        "class": "Bartlett\\CompatInfoDb\\Application\\Command\\Polyfill\\PolyfillHandler",
+                        "layer": "Application"
+                    }
+                },
+                {
+                    "message": {
+                        "text": "Method [Bartlett\\CompatInfoDb\\Application\\Command\\Polyfill\\PolyfillHandler::analyse()] has cyclomatic complexity of 10, maximum allowed is 5"
+                    },
+                    "ruleId": "ddd.safety.application_max_complexity",
+                    "level": "error",
+                    "locations": [
+                        {
+                            "physicalLocation": {
+                                "artifactLocation": {
+                                    "uri": "../php-compatinfo-db/src/Application/Command/Polyfill/PolyfillHandler.php",
+                                    "uriBaseId": "SOURCE_ROOT"
+                                },
+                                "region": {
+                                    "startLine": 243
+                                },
+                                "contextRegion": {
+                                    "startLine": 241,
+                                    "endLine": 245
+                                }
+                            }
+                        }
+                    ],
+                    "partialFingerprints": {
+                        "ddd.safety.application_max_complexity": "c2cb867f27030143bae9af22187ae8df7d512f8da55248b429ca880776d00d37"
+                    },
+                    "properties": {
+                        "class": "Bartlett\\CompatInfoDb\\Application\\Command\\Polyfill\\PolyfillHandler",
+                        "layer": "Application"
+                    }
+                },
+                {
+                    "message": {
+                        "text": "Method [Bartlett\\CompatInfoDb\\Application\\Command\\Polyfill\\PolyfillHandler::analyse()] is 54 lines long, maximum allowed is 20"
+                    },
+                    "ruleId": "ddd.safety.application_max_method_length",
+                    "level": "error",
+                    "locations": [
+                        {
+                            "physicalLocation": {
+                                "artifactLocation": {
+                                    "uri": "../php-compatinfo-db/src/Application/Command/Polyfill/PolyfillHandler.php",
+                                    "uriBaseId": "SOURCE_ROOT"
+                                },
+                                "region": {
+                                    "startLine": 243
+                                },
+                                "contextRegion": {
+                                    "startLine": 241,
+                                    "endLine": 245
+                                }
+                            }
+                        }
+                    ],
+                    "partialFingerprints": {
+                        "ddd.safety.application_max_method_length": "c2cb867f27030143bae9af22187ae8df7d512f8da55248b429ca880776d00d37"
+                    },
+                    "properties": {
+                        "class": "Bartlett\\CompatInfoDb\\Application\\Command\\Polyfill\\PolyfillHandler",
+                        "layer": "Application"
+                    }
+                },
+                {
+                    "message": {
+                        "text": "Method [Bartlett\\CompatInfoDb\\Application\\Command\\Polyfill\\PolyfillHandler::updateReference()] has cyclomatic complexity of 10, maximum allowed is 5"
+                    },
+                    "ruleId": "ddd.safety.application_max_complexity",
+                    "level": "error",
+                    "locations": [
+                        {
+                            "physicalLocation": {
+                                "artifactLocation": {
+                                    "uri": "../php-compatinfo-db/src/Application/Command/Polyfill/PolyfillHandler.php",
+                                    "uriBaseId": "SOURCE_ROOT"
+                                },
+                                "region": {
+                                    "startLine": 304
+                                },
+                                "contextRegion": {
+                                    "startLine": 302,
+                                    "endLine": 306
+                                }
+                            }
+                        }
+                    ],
+                    "partialFingerprints": {
+                        "ddd.safety.application_max_complexity": "c2cb867f27030143bae9af22187ae8df7d512f8da55248b429ca880776d00d37"
+                    },
+                    "properties": {
+                        "class": "Bartlett\\CompatInfoDb\\Application\\Command\\Polyfill\\PolyfillHandler",
+                        "layer": "Application"
+                    }
+                },
+                {
+                    "message": {
+                        "text": "Method [Bartlett\\CompatInfoDb\\Application\\Command\\Polyfill\\PolyfillHandler::updateReference()] is 36 lines long, maximum allowed is 20"
+                    },
+                    "ruleId": "ddd.safety.application_max_method_length",
+                    "level": "error",
+                    "locations": [
+                        {
+                            "physicalLocation": {
+                                "artifactLocation": {
+                                    "uri": "../php-compatinfo-db/src/Application/Command/Polyfill/PolyfillHandler.php",
+                                    "uriBaseId": "SOURCE_ROOT"
+                                },
+                                "region": {
+                                    "startLine": 304
+                                },
+                                "contextRegion": {
+                                    "startLine": 302,
+                                    "endLine": 306
+                                }
+                            }
+                        }
+                    ],
+                    "partialFingerprints": {
+                        "ddd.safety.application_max_method_length": "c2cb867f27030143bae9af22187ae8df7d512f8da55248b429ca880776d00d37"
+                    },
+                    "properties": {
+                        "class": "Bartlett\\CompatInfoDb\\Application\\Command\\Polyfill\\PolyfillHandler",
+                        "layer": "Application"
+                    }
+                },
+                {
+                    "message": {
+                        "text": "Method [Bartlett\\CompatInfoDb\\Application\\Command\\Release\\ReleaseHandler::addNewRelease()] has cyclomatic complexity of 6, maximum allowed is 5"
+                    },
+                    "ruleId": "ddd.safety.application_max_complexity",
+                    "level": "error",
+                    "locations": [
+                        {
+                            "physicalLocation": {
+                                "artifactLocation": {
+                                    "uri": "../php-compatinfo-db/src/Application/Command/Release/ReleaseHandler.php",
+                                    "uriBaseId": "SOURCE_ROOT"
+                                },
+                                "region": {
+                                    "startLine": 89
+                                },
+                                "contextRegion": {
+                                    "startLine": 87,
+                                    "endLine": 91
+                                }
+                            }
+                        }
+                    ],
+                    "partialFingerprints": {
+                        "ddd.safety.application_max_complexity": "375b105b006c6b58ccaef5c1a744c574367f59e390b04642f3c9b9fcbb6a71bb"
+                    },
+                    "properties": {
+                        "class": "Bartlett\\CompatInfoDb\\Application\\Command\\Release\\ReleaseHandler",
+                        "layer": "Application"
+                    }
+                },
+                {
+                    "message": {
+                        "text": "Method [Bartlett\\CompatInfoDb\\Application\\Command\\Release\\ReleaseHandler::addNewRelease()] is 33 lines long, maximum allowed is 20"
+                    },
+                    "ruleId": "ddd.safety.application_max_method_length",
+                    "level": "error",
+                    "locations": [
+                        {
+                            "physicalLocation": {
+                                "artifactLocation": {
+                                    "uri": "../php-compatinfo-db/src/Application/Command/Release/ReleaseHandler.php",
+                                    "uriBaseId": "SOURCE_ROOT"
+                                },
+                                "region": {
+                                    "startLine": 89
+                                },
+                                "contextRegion": {
+                                    "startLine": 87,
+                                    "endLine": 91
+                                }
+                            }
+                        }
+                    ],
+                    "partialFingerprints": {
+                        "ddd.safety.application_max_method_length": "375b105b006c6b58ccaef5c1a744c574367f59e390b04642f3c9b9fcbb6a71bb"
+                    },
+                    "properties": {
+                        "class": "Bartlett\\CompatInfoDb\\Application\\Command\\Release\\ReleaseHandler",
+                        "layer": "Application"
+                    }
+                },
+                {
+                    "message": {
+                        "text": "Method [Bartlett\\CompatInfoDb\\Application\\Command\\Release\\ReleaseHandler::tagPhpMaxVersion()] has cyclomatic complexity of 7, maximum allowed is 5"
+                    },
+                    "ruleId": "ddd.safety.application_max_complexity",
+                    "level": "error",
+                    "locations": [
+                        {
+                            "physicalLocation": {
+                                "artifactLocation": {
+                                    "uri": "../php-compatinfo-db/src/Application/Command/Release/ReleaseHandler.php",
+                                    "uriBaseId": "SOURCE_ROOT"
+                                },
+                                "region": {
+                                    "startLine": 129
+                                },
+                                "contextRegion": {
+                                    "startLine": 127,
+                                    "endLine": 131
+                                }
+                            }
+                        }
+                    ],
+                    "partialFingerprints": {
+                        "ddd.safety.application_max_complexity": "375b105b006c6b58ccaef5c1a744c574367f59e390b04642f3c9b9fcbb6a71bb"
+                    },
+                    "properties": {
+                        "class": "Bartlett\\CompatInfoDb\\Application\\Command\\Release\\ReleaseHandler",
+                        "layer": "Application"
+                    }
+                },
+                {
+                    "message": {
+                        "text": "Method [Bartlett\\CompatInfoDb\\Application\\Command\\Release\\ReleaseHandler::tagPhpMaxVersion()] is 42 lines long, maximum allowed is 20"
+                    },
+                    "ruleId": "ddd.safety.application_max_method_length",
+                    "level": "error",
+                    "locations": [
+                        {
+                            "physicalLocation": {
+                                "artifactLocation": {
+                                    "uri": "../php-compatinfo-db/src/Application/Command/Release/ReleaseHandler.php",
+                                    "uriBaseId": "SOURCE_ROOT"
+                                },
+                                "region": {
+                                    "startLine": 129
+                                },
+                                "contextRegion": {
+                                    "startLine": 127,
+                                    "endLine": 131
+                                }
+                            }
+                        }
+                    ],
+                    "partialFingerprints": {
+                        "ddd.safety.application_max_method_length": "375b105b006c6b58ccaef5c1a744c574367f59e390b04642f3c9b9fcbb6a71bb"
+                    },
+                    "properties": {
+                        "class": "Bartlett\\CompatInfoDb\\Application\\Command\\Release\\ReleaseHandler",
+                        "layer": "Application"
+                    }
+                },
+                {
+                    "message": {
+                        "text": "Method [Bartlett\\CompatInfoDb\\Application\\Command\\Release\\ReleaseHandler::componentDataProvider()] is 531 lines long, maximum allowed is 20"
+                    },
+                    "ruleId": "ddd.safety.application_max_method_length",
+                    "level": "error",
+                    "locations": [
+                        {
+                            "physicalLocation": {
+                                "artifactLocation": {
+                                    "uri": "../php-compatinfo-db/src/Application/Command/Release/ReleaseHandler.php",
+                                    "uriBaseId": "SOURCE_ROOT"
+                                },
+                                "region": {
+                                    "startLine": 180
+                                },
+                                "contextRegion": {
+                                    "startLine": 178,
+                                    "endLine": 182
+                                }
+                            }
+                        }
+                    ],
+                    "partialFingerprints": {
+                        "ddd.safety.application_max_method_length": "375b105b006c6b58ccaef5c1a744c574367f59e390b04642f3c9b9fcbb6a71bb"
+                    },
+                    "properties": {
+                        "class": "Bartlett\\CompatInfoDb\\Application\\Command\\Release\\ReleaseHandler",
+                        "layer": "Application"
+                    }
+                },
+                {
+                    "message": {
+                        "text": "Method [Bartlett\\CompatInfoDb\\Application\\Event\\Dispatcher\\EventDispatcher::__construct()] has cyclomatic complexity of 7, maximum allowed is 5"
+                    },
+                    "ruleId": "ddd.safety.application_max_complexity",
+                    "level": "error",
+                    "locations": [
+                        {
+                            "physicalLocation": {
+                                "artifactLocation": {
+                                    "uri": "../php-compatinfo-db/src/Application/Event/Dispatcher/EventDispatcher.php",
+                                    "uriBaseId": "SOURCE_ROOT"
+                                },
+                                "region": {
+                                    "startLine": 38
+                                },
+                                "contextRegion": {
+                                    "startLine": 36,
+                                    "endLine": 40
+                                }
+                            }
+                        }
+                    ],
+                    "partialFingerprints": {
+                        "ddd.safety.application_max_complexity": "8c604bd317537d2d44ad3fcfb3dea4f44fdbf5e6c5783175cb36c02a0e943858"
+                    },
+                    "properties": {
+                        "class": "Bartlett\\CompatInfoDb\\Application\\Event\\Dispatcher\\EventDispatcher",
+                        "layer": "Application"
+                    }
+                },
+                {
+                    "message": {
+                        "text": "Method [Bartlett\\CompatInfoDb\\Application\\Event\\Dispatcher\\EventDispatcher::__construct()] is 35 lines long, maximum allowed is 20"
+                    },
+                    "ruleId": "ddd.safety.application_max_method_length",
+                    "level": "error",
+                    "locations": [
+                        {
+                            "physicalLocation": {
+                                "artifactLocation": {
+                                    "uri": "../php-compatinfo-db/src/Application/Event/Dispatcher/EventDispatcher.php",
+                                    "uriBaseId": "SOURCE_ROOT"
+                                },
+                                "region": {
+                                    "startLine": 38
+                                },
+                                "contextRegion": {
+                                    "startLine": 36,
+                                    "endLine": 40
+                                }
+                            }
+                        }
+                    ],
+                    "partialFingerprints": {
+                        "ddd.safety.application_max_method_length": "8c604bd317537d2d44ad3fcfb3dea4f44fdbf5e6c5783175cb36c02a0e943858"
+                    },
+                    "properties": {
+                        "class": "Bartlett\\CompatInfoDb\\Application\\Event\\Dispatcher\\EventDispatcher",
+                        "layer": "Application"
+                    }
+                },
+                {
+                    "message": {
+                        "text": "Class [Bartlett\\CompatInfoDb\\Application\\Query\\Diagnose\\DiagnoseHandler] in layer [Application] must not depend on [Bartlett\\CompatInfoDb\\Infrastructure\\ProjectRequirements] which belongs to layer [Infrastructure]"
+                    },
+                    "ruleId": "ddd.layer.application_not_depend_infrastructure",
+                    "level": "error",
+                    "locations": [
+                        {
+                            "physicalLocation": {
+                                "artifactLocation": {
+                                    "uri": "../php-compatinfo-db/src/Application/Query/Diagnose/DiagnoseHandler.php",
+                                    "uriBaseId": "SOURCE_ROOT"
+                                },
+                                "region": {
+                                    "startLine": 23
+                                },
+                                "contextRegion": {
+                                    "startLine": 21,
+                                    "endLine": 25
+                                }
+                            }
+                        }
+                    ],
+                    "partialFingerprints": {
+                        "ddd.layer.application_not_depend_infrastructure": "940fad8e15281b77c59e1efca43110f28c10ec0f76efa9cbef92203cbc87c7ac"
+                    },
+                    "properties": {
+                        "class": "Bartlett\\CompatInfoDb\\Application\\Query\\Diagnose\\DiagnoseHandler",
+                        "layer": "Application"
+                    }
+                },
+                {
+                    "message": {
+                        "text": "Class [Bartlett\\CompatInfoDb\\Application\\Query\\Diagnose\\DiagnoseHandler] in layer [Application] must not depend on [Bartlett\\CompatInfoDb\\Infrastructure\\RequirementsInterface] which belongs to layer [Infrastructure]"
+                    },
+                    "ruleId": "ddd.layer.application_not_depend_infrastructure",
+                    "level": "error",
+                    "locations": [
+                        {
+                            "physicalLocation": {
+                                "artifactLocation": {
+                                    "uri": "../php-compatinfo-db/src/Application/Query/Diagnose/DiagnoseHandler.php",
+                                    "uriBaseId": "SOURCE_ROOT"
+                                },
+                                "region": {
+                                    "startLine": 23
+                                },
+                                "contextRegion": {
+                                    "startLine": 21,
+                                    "endLine": 25
+                                }
+                            }
+                        }
+                    ],
+                    "partialFingerprints": {
+                        "ddd.layer.application_not_depend_infrastructure": "940fad8e15281b77c59e1efca43110f28c10ec0f76efa9cbef92203cbc87c7ac"
+                    },
+                    "properties": {
+                        "class": "Bartlett\\CompatInfoDb\\Application\\Query\\Diagnose\\DiagnoseHandler",
+                        "layer": "Application"
+                    }
+                },
+                {
+                    "message": {
+                        "text": "Method [Bartlett\\CompatInfoDb\\Application\\Query\\Doctor\\DoctorHandler::__invoke()] has cyclomatic complexity of 14, maximum allowed is 5"
+                    },
+                    "ruleId": "ddd.safety.application_max_complexity",
+                    "level": "error",
+                    "locations": [
+                        {
+                            "physicalLocation": {
+                                "artifactLocation": {
+                                    "uri": "../php-compatinfo-db/src/Application/Query/Doctor/DoctorHandler.php",
+                                    "uriBaseId": "SOURCE_ROOT"
+                                },
+                                "region": {
+                                    "startLine": 61
+                                },
+                                "contextRegion": {
+                                    "startLine": 59,
+                                    "endLine": 63
+                                }
+                            }
+                        }
+                    ],
+                    "partialFingerprints": {
+                        "ddd.safety.application_max_complexity": "31d9e7b4a0582dce379a86bcd285d4bbc71d5363274d730832507a7c0c687486"
+                    },
+                    "properties": {
+                        "class": "Bartlett\\CompatInfoDb\\Application\\Query\\Doctor\\DoctorHandler",
+                        "layer": "Application"
+                    }
+                },
+                {
+                    "message": {
+                        "text": "Method [Bartlett\\CompatInfoDb\\Application\\Query\\Doctor\\DoctorHandler::__invoke()] is 85 lines long, maximum allowed is 20"
+                    },
+                    "ruleId": "ddd.safety.application_max_method_length",
+                    "level": "error",
+                    "locations": [
+                        {
+                            "physicalLocation": {
+                                "artifactLocation": {
+                                    "uri": "../php-compatinfo-db/src/Application/Query/Doctor/DoctorHandler.php",
+                                    "uriBaseId": "SOURCE_ROOT"
+                                },
+                                "region": {
+                                    "startLine": 61
+                                },
+                                "contextRegion": {
+                                    "startLine": 59,
+                                    "endLine": 63
+                                }
+                            }
+                        }
+                    ],
+                    "partialFingerprints": {
+                        "ddd.safety.application_max_method_length": "31d9e7b4a0582dce379a86bcd285d4bbc71d5363274d730832507a7c0c687486"
+                    },
+                    "properties": {
+                        "class": "Bartlett\\CompatInfoDb\\Application\\Query\\Doctor\\DoctorHandler",
+                        "layer": "Application"
+                    }
+                },
+                {
+                    "message": {
+                        "text": "Method [Bartlett\\CompatInfoDb\\Application\\Query\\Doctor\\DoctorHandler::addDependency()] has cyclomatic complexity of 7, maximum allowed is 5"
+                    },
+                    "ruleId": "ddd.safety.application_max_complexity",
+                    "level": "error",
+                    "locations": [
+                        {
+                            "physicalLocation": {
+                                "artifactLocation": {
+                                    "uri": "../php-compatinfo-db/src/Application/Query/Doctor/DoctorHandler.php",
+                                    "uriBaseId": "SOURCE_ROOT"
+                                },
+                                "region": {
+                                    "startLine": 150
+                                },
+                                "contextRegion": {
+                                    "startLine": 148,
+                                    "endLine": 152
+                                }
+                            }
+                        }
+                    ],
+                    "partialFingerprints": {
+                        "ddd.safety.application_max_complexity": "31d9e7b4a0582dce379a86bcd285d4bbc71d5363274d730832507a7c0c687486"
+                    },
+                    "properties": {
+                        "class": "Bartlett\\CompatInfoDb\\Application\\Query\\Doctor\\DoctorHandler",
+                        "layer": "Application"
+                    }
+                },
+                {
+                    "message": {
+                        "text": "Method [Bartlett\\CompatInfoDb\\Application\\Query\\Doctor\\DoctorHandler::addDependency()] is 36 lines long, maximum allowed is 20"
+                    },
+                    "ruleId": "ddd.safety.application_max_method_length",
+                    "level": "error",
+                    "locations": [
+                        {
+                            "physicalLocation": {
+                                "artifactLocation": {
+                                    "uri": "../php-compatinfo-db/src/Application/Query/Doctor/DoctorHandler.php",
+                                    "uriBaseId": "SOURCE_ROOT"
+                                },
+                                "region": {
+                                    "startLine": 150
+                                },
+                                "contextRegion": {
+                                    "startLine": 148,
+                                    "endLine": 152
+                                }
+                            }
+                        }
+                    ],
+                    "partialFingerprints": {
+                        "ddd.safety.application_max_method_length": "31d9e7b4a0582dce379a86bcd285d4bbc71d5363274d730832507a7c0c687486"
+                    },
+                    "properties": {
+                        "class": "Bartlett\\CompatInfoDb\\Application\\Query\\Doctor\\DoctorHandler",
+                        "layer": "Application"
+                    }
+                },
+                {
+                    "message": {
+                        "text": "Method [Bartlett\\CompatInfoDb\\Application\\Query\\ListRef\\ListHandler::__invoke()] has cyclomatic complexity of 7, maximum allowed is 5"
+                    },
+                    "ruleId": "ddd.safety.application_max_complexity",
+                    "level": "error",
+                    "locations": [
+                        {
+                            "physicalLocation": {
+                                "artifactLocation": {
+                                    "uri": "../php-compatinfo-db/src/Application/Query/ListRef/ListHandler.php",
+                                    "uriBaseId": "SOURCE_ROOT"
+                                },
+                                "region": {
+                                    "startLine": 49
+                                },
+                                "contextRegion": {
+                                    "startLine": 47,
+                                    "endLine": 51
+                                }
+                            }
+                        }
+                    ],
+                    "partialFingerprints": {
+                        "ddd.safety.application_max_complexity": "c8afad31473638358d678d81ee1cc4a43975607819a03dcb98fbd7679307c373"
+                    },
+                    "properties": {
+                        "class": "Bartlett\\CompatInfoDb\\Application\\Query\\ListRef\\ListHandler",
+                        "layer": "Application"
+                    }
+                },
+                {
+                    "message": {
+                        "text": "Method [Bartlett\\CompatInfoDb\\Application\\Query\\ListRef\\ListHandler::__invoke()] is 29 lines long, maximum allowed is 20"
+                    },
+                    "ruleId": "ddd.safety.application_max_method_length",
+                    "level": "error",
+                    "locations": [
+                        {
+                            "physicalLocation": {
+                                "artifactLocation": {
+                                    "uri": "../php-compatinfo-db/src/Application/Query/ListRef/ListHandler.php",
+                                    "uriBaseId": "SOURCE_ROOT"
+                                },
+                                "region": {
+                                    "startLine": 49
+                                },
+                                "contextRegion": {
+                                    "startLine": 47,
+                                    "endLine": 51
+                                }
+                            }
+                        }
+                    ],
+                    "partialFingerprints": {
+                        "ddd.safety.application_max_method_length": "c8afad31473638358d678d81ee1cc4a43975607819a03dcb98fbd7679307c373"
+                    },
+                    "properties": {
+                        "class": "Bartlett\\CompatInfoDb\\Application\\Query\\ListRef\\ListHandler",
+                        "layer": "Application"
+                    }
+                },
+                {
+                    "message": {
+                        "text": "Method [Bartlett\\CompatInfoDb\\Application\\Query\\ListRef\\ListHandler::filterPlatformByExtensionInstalled()] is 21 lines long, maximum allowed is 20"
+                    },
+                    "ruleId": "ddd.safety.application_max_method_length",
+                    "level": "error",
+                    "locations": [
+                        {
+                            "physicalLocation": {
+                                "artifactLocation": {
+                                    "uri": "../php-compatinfo-db/src/Application/Query/ListRef/ListHandler.php",
+                                    "uriBaseId": "SOURCE_ROOT"
+                                },
+                                "region": {
+                                    "startLine": 117
+                                },
+                                "contextRegion": {
+                                    "startLine": 115,
+                                    "endLine": 119
+                                }
+                            }
+                        }
+                    ],
+                    "partialFingerprints": {
+                        "ddd.safety.application_max_method_length": "c8afad31473638358d678d81ee1cc4a43975607819a03dcb98fbd7679307c373"
+                    },
+                    "properties": {
+                        "class": "Bartlett\\CompatInfoDb\\Application\\Query\\ListRef\\ListHandler",
+                        "layer": "Application"
+                    }
+                },
+                {
+                    "message": {
+                        "text": "Method [Bartlett\\CompatInfoDb\\Application\\Query\\ListRef\\ListHandler::filterPlatformByExtensionOutdated()] has cyclomatic complexity of 12, maximum allowed is 5"
+                    },
+                    "ruleId": "ddd.safety.application_max_complexity",
+                    "level": "error",
+                    "locations": [
+                        {
+                            "physicalLocation": {
+                                "artifactLocation": {
+                                    "uri": "../php-compatinfo-db/src/Application/Query/ListRef/ListHandler.php",
+                                    "uriBaseId": "SOURCE_ROOT"
+                                },
+                                "region": {
+                                    "startLine": 142
+                                },
+                                "contextRegion": {
+                                    "startLine": 140,
+                                    "endLine": 144
+                                }
+                            }
+                        }
+                    ],
+                    "partialFingerprints": {
+                        "ddd.safety.application_max_complexity": "c8afad31473638358d678d81ee1cc4a43975607819a03dcb98fbd7679307c373"
+                    },
+                    "properties": {
+                        "class": "Bartlett\\CompatInfoDb\\Application\\Query\\ListRef\\ListHandler",
+                        "layer": "Application"
+                    }
+                },
+                {
+                    "message": {
+                        "text": "Method [Bartlett\\CompatInfoDb\\Application\\Query\\ListRef\\ListHandler::filterPlatformByExtensionOutdated()] is 47 lines long, maximum allowed is 20"
+                    },
+                    "ruleId": "ddd.safety.application_max_method_length",
+                    "level": "error",
+                    "locations": [
+                        {
+                            "physicalLocation": {
+                                "artifactLocation": {
+                                    "uri": "../php-compatinfo-db/src/Application/Query/ListRef/ListHandler.php",
+                                    "uriBaseId": "SOURCE_ROOT"
+                                },
+                                "region": {
+                                    "startLine": 142
+                                },
+                                "contextRegion": {
+                                    "startLine": 140,
+                                    "endLine": 144
+                                }
+                            }
+                        }
+                    ],
+                    "partialFingerprints": {
+                        "ddd.safety.application_max_method_length": "c8afad31473638358d678d81ee1cc4a43975607819a03dcb98fbd7679307c373"
+                    },
+                    "properties": {
+                        "class": "Bartlett\\CompatInfoDb\\Application\\Query\\ListRef\\ListHandler",
+                        "layer": "Application"
+                    }
+                },
+                {
+                    "message": {
+                        "text": "Method [Bartlett\\CompatInfoDb\\Application\\Query\\ListRef\\ListHandler::filterPlatformByExtensionDeprecated()] has cyclomatic complexity of 7, maximum allowed is 5"
+                    },
+                    "ruleId": "ddd.safety.application_max_complexity",
+                    "level": "error",
+                    "locations": [
+                        {
+                            "physicalLocation": {
+                                "artifactLocation": {
+                                    "uri": "../php-compatinfo-db/src/Application/Query/ListRef/ListHandler.php",
+                                    "uriBaseId": "SOURCE_ROOT"
+                                },
+                                "region": {
+                                    "startLine": 193
+                                },
+                                "contextRegion": {
+                                    "startLine": 191,
+                                    "endLine": 195
+                                }
+                            }
+                        }
+                    ],
+                    "partialFingerprints": {
+                        "ddd.safety.application_max_complexity": "c8afad31473638358d678d81ee1cc4a43975607819a03dcb98fbd7679307c373"
+                    },
+                    "properties": {
+                        "class": "Bartlett\\CompatInfoDb\\Application\\Query\\ListRef\\ListHandler",
+                        "layer": "Application"
+                    }
+                },
+                {
+                    "message": {
+                        "text": "Method [Bartlett\\CompatInfoDb\\Application\\Query\\ListRef\\ListHandler::filterPlatformByExtensionDeprecated()] is 23 lines long, maximum allowed is 20"
+                    },
+                    "ruleId": "ddd.safety.application_max_method_length",
+                    "level": "error",
+                    "locations": [
+                        {
+                            "physicalLocation": {
+                                "artifactLocation": {
+                                    "uri": "../php-compatinfo-db/src/Application/Query/ListRef/ListHandler.php",
+                                    "uriBaseId": "SOURCE_ROOT"
+                                },
+                                "region": {
+                                    "startLine": 193
+                                },
+                                "contextRegion": {
+                                    "startLine": 191,
+                                    "endLine": 195
+                                }
+                            }
+                        }
+                    ],
+                    "partialFingerprints": {
+                        "ddd.safety.application_max_method_length": "c8afad31473638358d678d81ee1cc4a43975607819a03dcb98fbd7679307c373"
+                    },
+                    "properties": {
+                        "class": "Bartlett\\CompatInfoDb\\Application\\Query\\ListRef\\ListHandler",
+                        "layer": "Application"
+                    }
+                },
+                {
+                    "message": {
+                        "text": "Method [Bartlett\\CompatInfoDb\\Domain\\Factory\\ExtensionVersionProviderTrait::getExtensionVersion()] has cyclomatic complexity of 27, maximum allowed is 5"
+                    },
+                    "ruleId": "ddd.safety.domain_max_complexity",
+                    "level": "error",
+                    "locations": [
+                        {
+                            "physicalLocation": {
+                                "artifactLocation": {
+                                    "uri": "../php-compatinfo-db/src/Domain/Factory/ExtensionVersionProviderTrait.php",
+                                    "uriBaseId": "SOURCE_ROOT"
+                                },
+                                "region": {
+                                    "startLine": 51
+                                },
+                                "contextRegion": {
+                                    "startLine": 49,
+                                    "endLine": 53
+                                }
+                            }
+                        }
+                    ],
+                    "partialFingerprints": {
+                        "ddd.safety.domain_max_complexity": "0af961fb81ebff981906648caa18c0dec039cbc2c1169b94d338d5ea55b12f9b"
+                    },
+                    "properties": {
+                        "class": "Bartlett\\CompatInfoDb\\Domain\\Factory\\ExtensionVersionProviderTrait",
+                        "layer": "Domain"
+                    }
+                },
+                {
+                    "message": {
+                        "text": "Method [Bartlett\\CompatInfoDb\\Domain\\Factory\\ExtensionVersionProviderTrait::getExtensionVersion()] is 76 lines long, maximum allowed is 20"
+                    },
+                    "ruleId": "ddd.safety.domain_max_method_length",
+                    "level": "error",
+                    "locations": [
+                        {
+                            "physicalLocation": {
+                                "artifactLocation": {
+                                    "uri": "../php-compatinfo-db/src/Domain/Factory/ExtensionVersionProviderTrait.php",
+                                    "uriBaseId": "SOURCE_ROOT"
+                                },
+                                "region": {
+                                    "startLine": 51
+                                },
+                                "contextRegion": {
+                                    "startLine": 49,
+                                    "endLine": 53
+                                }
+                            }
+                        }
+                    ],
+                    "partialFingerprints": {
+                        "ddd.safety.domain_max_method_length": "0af961fb81ebff981906648caa18c0dec039cbc2c1169b94d338d5ea55b12f9b"
+                    },
+                    "properties": {
+                        "class": "Bartlett\\CompatInfoDb\\Domain\\Factory\\ExtensionVersionProviderTrait",
+                        "layer": "Domain"
+                    }
+                },
+                {
+                    "message": {
+                        "text": "Method [Bartlett\\CompatInfoDb\\Domain\\Factory\\ExtensionVersionProviderTrait::getLatestPhpVersion()] has cyclomatic complexity of 16, maximum allowed is 5"
+                    },
+                    "ruleId": "ddd.safety.domain_max_complexity",
+                    "level": "error",
+                    "locations": [
+                        {
+                            "physicalLocation": {
+                                "artifactLocation": {
+                                    "uri": "../php-compatinfo-db/src/Domain/Factory/ExtensionVersionProviderTrait.php",
+                                    "uriBaseId": "SOURCE_ROOT"
+                                },
+                                "region": {
+                                    "startLine": 131
+                                },
+                                "contextRegion": {
+                                    "startLine": 129,
+                                    "endLine": 133
+                                }
+                            }
+                        }
+                    ],
+                    "partialFingerprints": {
+                        "ddd.safety.domain_max_complexity": "0af961fb81ebff981906648caa18c0dec039cbc2c1169b94d338d5ea55b12f9b"
+                    },
+                    "properties": {
+                        "class": "Bartlett\\CompatInfoDb\\Domain\\Factory\\ExtensionVersionProviderTrait",
+                        "layer": "Domain"
+                    }
+                },
+                {
+                    "message": {
+                        "text": "Method [Bartlett\\CompatInfoDb\\Domain\\Factory\\ExtensionVersionProviderTrait::getLatestPhpVersion()] is 46 lines long, maximum allowed is 20"
+                    },
+                    "ruleId": "ddd.safety.domain_max_method_length",
+                    "level": "error",
+                    "locations": [
+                        {
+                            "physicalLocation": {
+                                "artifactLocation": {
+                                    "uri": "../php-compatinfo-db/src/Domain/Factory/ExtensionVersionProviderTrait.php",
+                                    "uriBaseId": "SOURCE_ROOT"
+                                },
+                                "region": {
+                                    "startLine": 131
+                                },
+                                "contextRegion": {
+                                    "startLine": 129,
+                                    "endLine": 133
+                                }
+                            }
+                        }
+                    ],
+                    "partialFingerprints": {
+                        "ddd.safety.domain_max_method_length": "0af961fb81ebff981906648caa18c0dec039cbc2c1169b94d338d5ea55b12f9b"
+                    },
+                    "properties": {
+                        "class": "Bartlett\\CompatInfoDb\\Domain\\Factory\\ExtensionVersionProviderTrait",
+                        "layer": "Domain"
+                    }
+                },
+                {
+                    "message": {
+                        "text": "Method [Bartlett\\CompatInfoDb\\Domain\\Factory\\LibraryVersionProviderTrait::getPrettyVersion()] has cyclomatic complexity of 34, maximum allowed is 5"
+                    },
+                    "ruleId": "ddd.safety.domain_max_complexity",
+                    "level": "error",
+                    "locations": [
+                        {
+                            "physicalLocation": {
+                                "artifactLocation": {
+                                    "uri": "../php-compatinfo-db/src/Domain/Factory/LibraryVersionProviderTrait.php",
+                                    "uriBaseId": "SOURCE_ROOT"
+                                },
+                                "region": {
+                                    "startLine": 93
+                                },
+                                "contextRegion": {
+                                    "startLine": 91,
+                                    "endLine": 95
+                                }
+                            }
+                        }
+                    ],
+                    "partialFingerprints": {
+                        "ddd.safety.domain_max_complexity": "2a209aed80f0d0615f3972f5686f1893ecefea7bca3cc639523bf030c0f98ab7"
+                    },
+                    "properties": {
+                        "class": "Bartlett\\CompatInfoDb\\Domain\\Factory\\LibraryVersionProviderTrait",
+                        "layer": "Domain"
+                    }
+                },
+                {
+                    "message": {
+                        "text": "Method [Bartlett\\CompatInfoDb\\Domain\\Factory\\LibraryVersionProviderTrait::getPrettyVersion()] is 126 lines long, maximum allowed is 20"
+                    },
+                    "ruleId": "ddd.safety.domain_max_method_length",
+                    "level": "error",
+                    "locations": [
+                        {
+                            "physicalLocation": {
+                                "artifactLocation": {
+                                    "uri": "../php-compatinfo-db/src/Domain/Factory/LibraryVersionProviderTrait.php",
+                                    "uriBaseId": "SOURCE_ROOT"
+                                },
+                                "region": {
+                                    "startLine": 93
+                                },
+                                "contextRegion": {
+                                    "startLine": 91,
+                                    "endLine": 95
+                                }
+                            }
+                        }
+                    ],
+                    "partialFingerprints": {
+                        "ddd.safety.domain_max_method_length": "2a209aed80f0d0615f3972f5686f1893ecefea7bca3cc639523bf030c0f98ab7"
+                    },
+                    "properties": {
+                        "class": "Bartlett\\CompatInfoDb\\Domain\\Factory\\LibraryVersionProviderTrait",
+                        "layer": "Domain"
+                    }
+                },
+                {
+                    "message": {
+                        "text": "Method [Bartlett\\CompatInfoDb\\Domain\\ValueObject\\Extension::__construct()] has cyclomatic complexity of 7, maximum allowed is 5"
+                    },
+                    "ruleId": "ddd.safety.domain_max_complexity",
+                    "level": "error",
+                    "locations": [
+                        {
+                            "physicalLocation": {
+                                "artifactLocation": {
+                                    "uri": "../php-compatinfo-db/src/Domain/ValueObject/Extension.php",
+                                    "uriBaseId": "SOURCE_ROOT"
+                                },
+                                "region": {
+                                    "startLine": 62
+                                },
+                                "contextRegion": {
+                                    "startLine": 60,
+                                    "endLine": 64
+                                }
+                            }
+                        }
+                    ],
+                    "partialFingerprints": {
+                        "ddd.safety.domain_max_complexity": "52a5ecc6e7245ef312e82b8282f8b2baf14564c2dc381fb6393a6f9eec52b4fc"
+                    },
+                    "properties": {
+                        "class": "Bartlett\\CompatInfoDb\\Domain\\ValueObject\\Extension",
+                        "layer": "Domain"
+                    }
+                },
+                {
+                    "message": {
+                        "text": "Method [Bartlett\\CompatInfoDb\\Domain\\ValueObject\\Extension::__construct()] is 38 lines long, maximum allowed is 20"
+                    },
+                    "ruleId": "ddd.safety.domain_max_method_length",
+                    "level": "error",
+                    "locations": [
+                        {
+                            "physicalLocation": {
+                                "artifactLocation": {
+                                    "uri": "../php-compatinfo-db/src/Domain/ValueObject/Extension.php",
+                                    "uriBaseId": "SOURCE_ROOT"
+                                },
+                                "region": {
+                                    "startLine": 62
+                                },
+                                "contextRegion": {
+                                    "startLine": 60,
+                                    "endLine": 64
+                                }
+                            }
+                        }
+                    ],
+                    "partialFingerprints": {
+                        "ddd.safety.domain_max_method_length": "52a5ecc6e7245ef312e82b8282f8b2baf14564c2dc381fb6393a6f9eec52b4fc"
+                    },
+                    "properties": {
+                        "class": "Bartlett\\CompatInfoDb\\Domain\\ValueObject\\Extension",
+                        "layer": "Domain"
+                    }
+                }
+            ],
+            "automationDetails": {
+                "id": "Daily run 2026-12-02T08:27:18+00:00"
+            }
+        }
+    ]
+}

@@ -1,0 +1,391 @@
+{
+    "violations": [
+        {
+            "rule": "ddd.safety.application_max_complexity",
+            "message": "Method [Bartlett\\CompatInfoDb\\Application\\Command\\Build\\BuildHandler::__invoke()] has cyclomatic complexity of 9, maximum allowed is 5",
+            "file": "\/shared\/backups\/bartlett\/php-compatinfo-db\/src\/Application\/Command\/Build\/BuildHandler.php",
+            "line": 49,
+            "class": "Bartlett\\CompatInfoDb\\Application\\Command\\Build\\BuildHandler",
+            "layer": "Application"
+        },
+        {
+            "rule": "ddd.safety.application_max_method_length",
+            "message": "Method [Bartlett\\CompatInfoDb\\Application\\Command\\Build\\BuildHandler::__invoke()] is 69 lines long, maximum allowed is 20",
+            "file": "\/shared\/backups\/bartlett\/php-compatinfo-db\/src\/Application\/Command\/Build\/BuildHandler.php",
+            "line": 49,
+            "class": "Bartlett\\CompatInfoDb\\Application\\Command\\Build\\BuildHandler",
+            "layer": "Application"
+        },
+        {
+            "rule": "ddd.safety.application_max_complexity",
+            "message": "Method [Bartlett\\CompatInfoDb\\Application\\Command\\Build\\BuildHandler::buildMethods()] has cyclomatic complexity of 8, maximum allowed is 5",
+            "file": "\/shared\/backups\/bartlett\/php-compatinfo-db\/src\/Application\/Command\/Build\/BuildHandler.php",
+            "line": 174,
+            "class": "Bartlett\\CompatInfoDb\\Application\\Command\\Build\\BuildHandler",
+            "layer": "Application"
+        },
+        {
+            "rule": "ddd.safety.application_max_method_length",
+            "message": "Method [Bartlett\\CompatInfoDb\\Application\\Command\\Build\\BuildHandler::buildMethods()] is 50 lines long, maximum allowed is 20",
+            "file": "\/shared\/backups\/bartlett\/php-compatinfo-db\/src\/Application\/Command\/Build\/BuildHandler.php",
+            "line": 174,
+            "class": "Bartlett\\CompatInfoDb\\Application\\Command\\Build\\BuildHandler",
+            "layer": "Application"
+        },
+        {
+            "rule": "ddd.safety.application_max_method_length",
+            "message": "Method [Bartlett\\CompatInfoDb\\Application\\Command\\Build\\BuildHandler::buildClassConstants()] is 22 lines long, maximum allowed is 20",
+            "file": "\/shared\/backups\/bartlett\/php-compatinfo-db\/src\/Application\/Command\/Build\/BuildHandler.php",
+            "line": 232,
+            "class": "Bartlett\\CompatInfoDb\\Application\\Command\\Build\\BuildHandler",
+            "layer": "Application"
+        },
+        {
+            "rule": "ddd.safety.application_max_method_length",
+            "message": "Method [Bartlett\\CompatInfoDb\\Application\\Command\\Create\\CreateHandler::__invoke()] is 28 lines long, maximum allowed is 20",
+            "file": "\/shared\/backups\/bartlett\/php-compatinfo-db\/src\/Application\/Command\/Create\/CreateHandler.php",
+            "line": 38,
+            "class": "Bartlett\\CompatInfoDb\\Application\\Command\\Create\\CreateHandler",
+            "layer": "Application"
+        },
+        {
+            "rule": "ddd.safety.application_max_complexity",
+            "message": "Method [Bartlett\\CompatInfoDb\\Application\\Command\\Init\\InitHandler::__invoke()] has cyclomatic complexity of 6, maximum allowed is 5",
+            "file": "\/shared\/backups\/bartlett\/php-compatinfo-db\/src\/Application\/Command\/Init\/InitHandler.php",
+            "line": 72,
+            "class": "Bartlett\\CompatInfoDb\\Application\\Command\\Init\\InitHandler",
+            "layer": "Application"
+        },
+        {
+            "rule": "ddd.safety.application_max_method_length",
+            "message": "Method [Bartlett\\CompatInfoDb\\Application\\Command\\Init\\InitHandler::__invoke()] is 34 lines long, maximum allowed is 20",
+            "file": "\/shared\/backups\/bartlett\/php-compatinfo-db\/src\/Application\/Command\/Init\/InitHandler.php",
+            "line": 72,
+            "class": "Bartlett\\CompatInfoDb\\Application\\Command\\Init\\InitHandler",
+            "layer": "Application"
+        },
+        {
+            "rule": "ddd.safety.application_max_complexity",
+            "message": "Method [Bartlett\\CompatInfoDb\\Application\\Command\\Init\\InitHandler::buildDistribution()] has cyclomatic complexity of 20, maximum allowed is 5",
+            "file": "\/shared\/backups\/bartlett\/php-compatinfo-db\/src\/Application\/Command\/Init\/InitHandler.php",
+            "line": 110,
+            "class": "Bartlett\\CompatInfoDb\\Application\\Command\\Init\\InitHandler",
+            "layer": "Application"
+        },
+        {
+            "rule": "ddd.safety.application_max_method_length",
+            "message": "Method [Bartlett\\CompatInfoDb\\Application\\Command\\Init\\InitHandler::buildDistribution()] is 157 lines long, maximum allowed is 20",
+            "file": "\/shared\/backups\/bartlett\/php-compatinfo-db\/src\/Application\/Command\/Init\/InitHandler.php",
+            "line": 110,
+            "class": "Bartlett\\CompatInfoDb\\Application\\Command\\Init\\InitHandler",
+            "layer": "Application"
+        },
+        {
+            "rule": "ddd.safety.application_max_complexity",
+            "message": "Method [Bartlett\\CompatInfoDb\\Application\\Command\\Init\\InitHandler::buildExtension()] has cyclomatic complexity of 12, maximum allowed is 5",
+            "file": "\/shared\/backups\/bartlett\/php-compatinfo-db\/src\/Application\/Command\/Init\/InitHandler.php",
+            "line": 276,
+            "class": "Bartlett\\CompatInfoDb\\Application\\Command\\Init\\InitHandler",
+            "layer": "Application"
+        },
+        {
+            "rule": "ddd.safety.application_max_method_length",
+            "message": "Method [Bartlett\\CompatInfoDb\\Application\\Command\\Init\\InitHandler::buildExtension()] is 85 lines long, maximum allowed is 20",
+            "file": "\/shared\/backups\/bartlett\/php-compatinfo-db\/src\/Application\/Command\/Init\/InitHandler.php",
+            "line": 276,
+            "class": "Bartlett\\CompatInfoDb\\Application\\Command\\Init\\InitHandler",
+            "layer": "Application"
+        },
+        {
+            "rule": "ddd.safety.application_max_complexity",
+            "message": "Method [Bartlett\\CompatInfoDb\\Application\\Command\\Init\\InitHandler::useCoreReleases()] has cyclomatic complexity of 6, maximum allowed is 5",
+            "file": "\/shared\/backups\/bartlett\/php-compatinfo-db\/src\/Application\/Command\/Init\/InitHandler.php",
+            "line": 381,
+            "class": "Bartlett\\CompatInfoDb\\Application\\Command\\Init\\InitHandler",
+            "layer": "Application"
+        },
+        {
+            "rule": "ddd.safety.application_max_method_length",
+            "message": "Method [Bartlett\\CompatInfoDb\\Application\\Command\\Init\\InitHandler::useCoreReleases()] is 33 lines long, maximum allowed is 20",
+            "file": "\/shared\/backups\/bartlett\/php-compatinfo-db\/src\/Application\/Command\/Init\/InitHandler.php",
+            "line": 381,
+            "class": "Bartlett\\CompatInfoDb\\Application\\Command\\Init\\InitHandler",
+            "layer": "Application"
+        },
+        {
+            "rule": "ddd.safety.application_max_complexity",
+            "message": "Method [Bartlett\\CompatInfoDb\\Application\\Command\\Polyfill\\PolyfillHandler::__invoke()] has cyclomatic complexity of 16, maximum allowed is 5",
+            "file": "\/shared\/backups\/bartlett\/php-compatinfo-db\/src\/Application\/Command\/Polyfill\/PolyfillHandler.php",
+            "line": 65,
+            "class": "Bartlett\\CompatInfoDb\\Application\\Command\\Polyfill\\PolyfillHandler",
+            "layer": "Application"
+        },
+        {
+            "rule": "ddd.safety.application_max_method_length",
+            "message": "Method [Bartlett\\CompatInfoDb\\Application\\Command\\Polyfill\\PolyfillHandler::__invoke()] is 93 lines long, maximum allowed is 20",
+            "file": "\/shared\/backups\/bartlett\/php-compatinfo-db\/src\/Application\/Command\/Polyfill\/PolyfillHandler.php",
+            "line": 65,
+            "class": "Bartlett\\CompatInfoDb\\Application\\Command\\Polyfill\\PolyfillHandler",
+            "layer": "Application"
+        },
+        {
+            "rule": "ddd.safety.application_max_complexity",
+            "message": "Method [Bartlett\\CompatInfoDb\\Application\\Command\\Polyfill\\PolyfillHandler::analyse()] has cyclomatic complexity of 10, maximum allowed is 5",
+            "file": "\/shared\/backups\/bartlett\/php-compatinfo-db\/src\/Application\/Command\/Polyfill\/PolyfillHandler.php",
+            "line": 243,
+            "class": "Bartlett\\CompatInfoDb\\Application\\Command\\Polyfill\\PolyfillHandler",
+            "layer": "Application"
+        },
+        {
+            "rule": "ddd.safety.application_max_method_length",
+            "message": "Method [Bartlett\\CompatInfoDb\\Application\\Command\\Polyfill\\PolyfillHandler::analyse()] is 54 lines long, maximum allowed is 20",
+            "file": "\/shared\/backups\/bartlett\/php-compatinfo-db\/src\/Application\/Command\/Polyfill\/PolyfillHandler.php",
+            "line": 243,
+            "class": "Bartlett\\CompatInfoDb\\Application\\Command\\Polyfill\\PolyfillHandler",
+            "layer": "Application"
+        },
+        {
+            "rule": "ddd.safety.application_max_complexity",
+            "message": "Method [Bartlett\\CompatInfoDb\\Application\\Command\\Polyfill\\PolyfillHandler::updateReference()] has cyclomatic complexity of 10, maximum allowed is 5",
+            "file": "\/shared\/backups\/bartlett\/php-compatinfo-db\/src\/Application\/Command\/Polyfill\/PolyfillHandler.php",
+            "line": 304,
+            "class": "Bartlett\\CompatInfoDb\\Application\\Command\\Polyfill\\PolyfillHandler",
+            "layer": "Application"
+        },
+        {
+            "rule": "ddd.safety.application_max_method_length",
+            "message": "Method [Bartlett\\CompatInfoDb\\Application\\Command\\Polyfill\\PolyfillHandler::updateReference()] is 36 lines long, maximum allowed is 20",
+            "file": "\/shared\/backups\/bartlett\/php-compatinfo-db\/src\/Application\/Command\/Polyfill\/PolyfillHandler.php",
+            "line": 304,
+            "class": "Bartlett\\CompatInfoDb\\Application\\Command\\Polyfill\\PolyfillHandler",
+            "layer": "Application"
+        },
+        {
+            "rule": "ddd.safety.application_max_complexity",
+            "message": "Method [Bartlett\\CompatInfoDb\\Application\\Command\\Release\\ReleaseHandler::addNewRelease()] has cyclomatic complexity of 6, maximum allowed is 5",
+            "file": "\/shared\/backups\/bartlett\/php-compatinfo-db\/src\/Application\/Command\/Release\/ReleaseHandler.php",
+            "line": 89,
+            "class": "Bartlett\\CompatInfoDb\\Application\\Command\\Release\\ReleaseHandler",
+            "layer": "Application"
+        },
+        {
+            "rule": "ddd.safety.application_max_method_length",
+            "message": "Method [Bartlett\\CompatInfoDb\\Application\\Command\\Release\\ReleaseHandler::addNewRelease()] is 33 lines long, maximum allowed is 20",
+            "file": "\/shared\/backups\/bartlett\/php-compatinfo-db\/src\/Application\/Command\/Release\/ReleaseHandler.php",
+            "line": 89,
+            "class": "Bartlett\\CompatInfoDb\\Application\\Command\\Release\\ReleaseHandler",
+            "layer": "Application"
+        },
+        {
+            "rule": "ddd.safety.application_max_complexity",
+            "message": "Method [Bartlett\\CompatInfoDb\\Application\\Command\\Release\\ReleaseHandler::tagPhpMaxVersion()] has cyclomatic complexity of 7, maximum allowed is 5",
+            "file": "\/shared\/backups\/bartlett\/php-compatinfo-db\/src\/Application\/Command\/Release\/ReleaseHandler.php",
+            "line": 129,
+            "class": "Bartlett\\CompatInfoDb\\Application\\Command\\Release\\ReleaseHandler",
+            "layer": "Application"
+        },
+        {
+            "rule": "ddd.safety.application_max_method_length",
+            "message": "Method [Bartlett\\CompatInfoDb\\Application\\Command\\Release\\ReleaseHandler::tagPhpMaxVersion()] is 42 lines long, maximum allowed is 20",
+            "file": "\/shared\/backups\/bartlett\/php-compatinfo-db\/src\/Application\/Command\/Release\/ReleaseHandler.php",
+            "line": 129,
+            "class": "Bartlett\\CompatInfoDb\\Application\\Command\\Release\\ReleaseHandler",
+            "layer": "Application"
+        },
+        {
+            "rule": "ddd.safety.application_max_method_length",
+            "message": "Method [Bartlett\\CompatInfoDb\\Application\\Command\\Release\\ReleaseHandler::componentDataProvider()] is 531 lines long, maximum allowed is 20",
+            "file": "\/shared\/backups\/bartlett\/php-compatinfo-db\/src\/Application\/Command\/Release\/ReleaseHandler.php",
+            "line": 180,
+            "class": "Bartlett\\CompatInfoDb\\Application\\Command\\Release\\ReleaseHandler",
+            "layer": "Application"
+        },
+        {
+            "rule": "ddd.safety.application_max_complexity",
+            "message": "Method [Bartlett\\CompatInfoDb\\Application\\Event\\Dispatcher\\EventDispatcher::__construct()] has cyclomatic complexity of 7, maximum allowed is 5",
+            "file": "\/shared\/backups\/bartlett\/php-compatinfo-db\/src\/Application\/Event\/Dispatcher\/EventDispatcher.php",
+            "line": 38,
+            "class": "Bartlett\\CompatInfoDb\\Application\\Event\\Dispatcher\\EventDispatcher",
+            "layer": "Application"
+        },
+        {
+            "rule": "ddd.safety.application_max_method_length",
+            "message": "Method [Bartlett\\CompatInfoDb\\Application\\Event\\Dispatcher\\EventDispatcher::__construct()] is 35 lines long, maximum allowed is 20",
+            "file": "\/shared\/backups\/bartlett\/php-compatinfo-db\/src\/Application\/Event\/Dispatcher\/EventDispatcher.php",
+            "line": 38,
+            "class": "Bartlett\\CompatInfoDb\\Application\\Event\\Dispatcher\\EventDispatcher",
+            "layer": "Application"
+        },
+        {
+            "rule": "ddd.layer.application_not_depend_infrastructure",
+            "message": "Class [Bartlett\\CompatInfoDb\\Application\\Query\\Diagnose\\DiagnoseHandler] in layer [Application] must not depend on [Bartlett\\CompatInfoDb\\Infrastructure\\ProjectRequirements] which belongs to layer [Infrastructure]",
+            "file": "\/shared\/backups\/bartlett\/php-compatinfo-db\/src\/Application\/Query\/Diagnose\/DiagnoseHandler.php",
+            "line": 23,
+            "class": "Bartlett\\CompatInfoDb\\Application\\Query\\Diagnose\\DiagnoseHandler",
+            "layer": "Application"
+        },
+        {
+            "rule": "ddd.layer.application_not_depend_infrastructure",
+            "message": "Class [Bartlett\\CompatInfoDb\\Application\\Query\\Diagnose\\DiagnoseHandler] in layer [Application] must not depend on [Bartlett\\CompatInfoDb\\Infrastructure\\RequirementsInterface] which belongs to layer [Infrastructure]",
+            "file": "\/shared\/backups\/bartlett\/php-compatinfo-db\/src\/Application\/Query\/Diagnose\/DiagnoseHandler.php",
+            "line": 23,
+            "class": "Bartlett\\CompatInfoDb\\Application\\Query\\Diagnose\\DiagnoseHandler",
+            "layer": "Application"
+        },
+        {
+            "rule": "ddd.safety.application_max_complexity",
+            "message": "Method [Bartlett\\CompatInfoDb\\Application\\Query\\Doctor\\DoctorHandler::__invoke()] has cyclomatic complexity of 14, maximum allowed is 5",
+            "file": "\/shared\/backups\/bartlett\/php-compatinfo-db\/src\/Application\/Query\/Doctor\/DoctorHandler.php",
+            "line": 61,
+            "class": "Bartlett\\CompatInfoDb\\Application\\Query\\Doctor\\DoctorHandler",
+            "layer": "Application"
+        },
+        {
+            "rule": "ddd.safety.application_max_method_length",
+            "message": "Method [Bartlett\\CompatInfoDb\\Application\\Query\\Doctor\\DoctorHandler::__invoke()] is 85 lines long, maximum allowed is 20",
+            "file": "\/shared\/backups\/bartlett\/php-compatinfo-db\/src\/Application\/Query\/Doctor\/DoctorHandler.php",
+            "line": 61,
+            "class": "Bartlett\\CompatInfoDb\\Application\\Query\\Doctor\\DoctorHandler",
+            "layer": "Application"
+        },
+        {
+            "rule": "ddd.safety.application_max_complexity",
+            "message": "Method [Bartlett\\CompatInfoDb\\Application\\Query\\Doctor\\DoctorHandler::addDependency()] has cyclomatic complexity of 7, maximum allowed is 5",
+            "file": "\/shared\/backups\/bartlett\/php-compatinfo-db\/src\/Application\/Query\/Doctor\/DoctorHandler.php",
+            "line": 150,
+            "class": "Bartlett\\CompatInfoDb\\Application\\Query\\Doctor\\DoctorHandler",
+            "layer": "Application"
+        },
+        {
+            "rule": "ddd.safety.application_max_method_length",
+            "message": "Method [Bartlett\\CompatInfoDb\\Application\\Query\\Doctor\\DoctorHandler::addDependency()] is 36 lines long, maximum allowed is 20",
+            "file": "\/shared\/backups\/bartlett\/php-compatinfo-db\/src\/Application\/Query\/Doctor\/DoctorHandler.php",
+            "line": 150,
+            "class": "Bartlett\\CompatInfoDb\\Application\\Query\\Doctor\\DoctorHandler",
+            "layer": "Application"
+        },
+        {
+            "rule": "ddd.safety.application_max_complexity",
+            "message": "Method [Bartlett\\CompatInfoDb\\Application\\Query\\ListRef\\ListHandler::__invoke()] has cyclomatic complexity of 7, maximum allowed is 5",
+            "file": "\/shared\/backups\/bartlett\/php-compatinfo-db\/src\/Application\/Query\/ListRef\/ListHandler.php",
+            "line": 49,
+            "class": "Bartlett\\CompatInfoDb\\Application\\Query\\ListRef\\ListHandler",
+            "layer": "Application"
+        },
+        {
+            "rule": "ddd.safety.application_max_method_length",
+            "message": "Method [Bartlett\\CompatInfoDb\\Application\\Query\\ListRef\\ListHandler::__invoke()] is 29 lines long, maximum allowed is 20",
+            "file": "\/shared\/backups\/bartlett\/php-compatinfo-db\/src\/Application\/Query\/ListRef\/ListHandler.php",
+            "line": 49,
+            "class": "Bartlett\\CompatInfoDb\\Application\\Query\\ListRef\\ListHandler",
+            "layer": "Application"
+        },
+        {
+            "rule": "ddd.safety.application_max_method_length",
+            "message": "Method [Bartlett\\CompatInfoDb\\Application\\Query\\ListRef\\ListHandler::filterPlatformByExtensionInstalled()] is 21 lines long, maximum allowed is 20",
+            "file": "\/shared\/backups\/bartlett\/php-compatinfo-db\/src\/Application\/Query\/ListRef\/ListHandler.php",
+            "line": 117,
+            "class": "Bartlett\\CompatInfoDb\\Application\\Query\\ListRef\\ListHandler",
+            "layer": "Application"
+        },
+        {
+            "rule": "ddd.safety.application_max_complexity",
+            "message": "Method [Bartlett\\CompatInfoDb\\Application\\Query\\ListRef\\ListHandler::filterPlatformByExtensionOutdated()] has cyclomatic complexity of 12, maximum allowed is 5",
+            "file": "\/shared\/backups\/bartlett\/php-compatinfo-db\/src\/Application\/Query\/ListRef\/ListHandler.php",
+            "line": 142,
+            "class": "Bartlett\\CompatInfoDb\\Application\\Query\\ListRef\\ListHandler",
+            "layer": "Application"
+        },
+        {
+            "rule": "ddd.safety.application_max_method_length",
+            "message": "Method [Bartlett\\CompatInfoDb\\Application\\Query\\ListRef\\ListHandler::filterPlatformByExtensionOutdated()] is 47 lines long, maximum allowed is 20",
+            "file": "\/shared\/backups\/bartlett\/php-compatinfo-db\/src\/Application\/Query\/ListRef\/ListHandler.php",
+            "line": 142,
+            "class": "Bartlett\\CompatInfoDb\\Application\\Query\\ListRef\\ListHandler",
+            "layer": "Application"
+        },
+        {
+            "rule": "ddd.safety.application_max_complexity",
+            "message": "Method [Bartlett\\CompatInfoDb\\Application\\Query\\ListRef\\ListHandler::filterPlatformByExtensionDeprecated()] has cyclomatic complexity of 7, maximum allowed is 5",
+            "file": "\/shared\/backups\/bartlett\/php-compatinfo-db\/src\/Application\/Query\/ListRef\/ListHandler.php",
+            "line": 193,
+            "class": "Bartlett\\CompatInfoDb\\Application\\Query\\ListRef\\ListHandler",
+            "layer": "Application"
+        },
+        {
+            "rule": "ddd.safety.application_max_method_length",
+            "message": "Method [Bartlett\\CompatInfoDb\\Application\\Query\\ListRef\\ListHandler::filterPlatformByExtensionDeprecated()] is 23 lines long, maximum allowed is 20",
+            "file": "\/shared\/backups\/bartlett\/php-compatinfo-db\/src\/Application\/Query\/ListRef\/ListHandler.php",
+            "line": 193,
+            "class": "Bartlett\\CompatInfoDb\\Application\\Query\\ListRef\\ListHandler",
+            "layer": "Application"
+        },
+        {
+            "rule": "ddd.safety.domain_max_complexity",
+            "message": "Method [Bartlett\\CompatInfoDb\\Domain\\Factory\\ExtensionVersionProviderTrait::getExtensionVersion()] has cyclomatic complexity of 27, maximum allowed is 5",
+            "file": "\/shared\/backups\/bartlett\/php-compatinfo-db\/src\/Domain\/Factory\/ExtensionVersionProviderTrait.php",
+            "line": 51,
+            "class": "Bartlett\\CompatInfoDb\\Domain\\Factory\\ExtensionVersionProviderTrait",
+            "layer": "Domain"
+        },
+        {
+            "rule": "ddd.safety.domain_max_method_length",
+            "message": "Method [Bartlett\\CompatInfoDb\\Domain\\Factory\\ExtensionVersionProviderTrait::getExtensionVersion()] is 76 lines long, maximum allowed is 20",
+            "file": "\/shared\/backups\/bartlett\/php-compatinfo-db\/src\/Domain\/Factory\/ExtensionVersionProviderTrait.php",
+            "line": 51,
+            "class": "Bartlett\\CompatInfoDb\\Domain\\Factory\\ExtensionVersionProviderTrait",
+            "layer": "Domain"
+        },
+        {
+            "rule": "ddd.safety.domain_max_complexity",
+            "message": "Method [Bartlett\\CompatInfoDb\\Domain\\Factory\\ExtensionVersionProviderTrait::getLatestPhpVersion()] has cyclomatic complexity of 16, maximum allowed is 5",
+            "file": "\/shared\/backups\/bartlett\/php-compatinfo-db\/src\/Domain\/Factory\/ExtensionVersionProviderTrait.php",
+            "line": 131,
+            "class": "Bartlett\\CompatInfoDb\\Domain\\Factory\\ExtensionVersionProviderTrait",
+            "layer": "Domain"
+        },
+        {
+            "rule": "ddd.safety.domain_max_method_length",
+            "message": "Method [Bartlett\\CompatInfoDb\\Domain\\Factory\\ExtensionVersionProviderTrait::getLatestPhpVersion()] is 46 lines long, maximum allowed is 20",
+            "file": "\/shared\/backups\/bartlett\/php-compatinfo-db\/src\/Domain\/Factory\/ExtensionVersionProviderTrait.php",
+            "line": 131,
+            "class": "Bartlett\\CompatInfoDb\\Domain\\Factory\\ExtensionVersionProviderTrait",
+            "layer": "Domain"
+        },
+        {
+            "rule": "ddd.safety.domain_max_complexity",
+            "message": "Method [Bartlett\\CompatInfoDb\\Domain\\Factory\\LibraryVersionProviderTrait::getPrettyVersion()] has cyclomatic complexity of 34, maximum allowed is 5",
+            "file": "\/shared\/backups\/bartlett\/php-compatinfo-db\/src\/Domain\/Factory\/LibraryVersionProviderTrait.php",
+            "line": 93,
+            "class": "Bartlett\\CompatInfoDb\\Domain\\Factory\\LibraryVersionProviderTrait",
+            "layer": "Domain"
+        },
+        {
+            "rule": "ddd.safety.domain_max_method_length",
+            "message": "Method [Bartlett\\CompatInfoDb\\Domain\\Factory\\LibraryVersionProviderTrait::getPrettyVersion()] is 126 lines long, maximum allowed is 20",
+            "file": "\/shared\/backups\/bartlett\/php-compatinfo-db\/src\/Domain\/Factory\/LibraryVersionProviderTrait.php",
+            "line": 93,
+            "class": "Bartlett\\CompatInfoDb\\Domain\\Factory\\LibraryVersionProviderTrait",
+            "layer": "Domain"
+        },
+        {
+            "rule": "ddd.safety.domain_max_complexity",
+            "message": "Method [Bartlett\\CompatInfoDb\\Domain\\ValueObject\\Extension::__construct()] has cyclomatic complexity of 7, maximum allowed is 5",
+            "file": "\/shared\/backups\/bartlett\/php-compatinfo-db\/src\/Domain\/ValueObject\/Extension.php",
+            "line": 62,
+            "class": "Bartlett\\CompatInfoDb\\Domain\\ValueObject\\Extension",
+            "layer": "Domain"
+        },
+        {
+            "rule": "ddd.safety.domain_max_method_length",
+            "message": "Method [Bartlett\\CompatInfoDb\\Domain\\ValueObject\\Extension::__construct()] is 38 lines long, maximum allowed is 20",
+            "file": "\/shared\/backups\/bartlett\/php-compatinfo-db\/src\/Domain\/ValueObject\/Extension.php",
+            "line": 62,
+            "class": "Bartlett\\CompatInfoDb\\Domain\\ValueObject\\Extension",
+            "layer": "Domain"
+        }
+    ],
+    "total": 48,
+    "passed": false,
+    "elapsed": 0.11152815818786621
+}
