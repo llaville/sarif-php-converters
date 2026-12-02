@@ -141,7 +141,7 @@
 <g id="node15" class="node">
 <title>symfony/console</title>
 <path fill="#eeeeee" stroke="black" d="M661.97,-557.12C661.97,-557.12 488.97,-557.12 488.97,-557.12 482.97,-557.12 476.97,-551.12 476.97,-545.12 476.97,-545.12 476.97,-533.12 476.97,-533.12 476.97,-527.12 482.97,-521.12 488.97,-521.12 488.97,-521.12 661.97,-521.12 661.97,-521.12 667.97,-521.12 673.97,-527.12 673.97,-533.12 673.97,-533.12 673.97,-545.12 673.97,-545.12 673.97,-551.12 667.97,-557.12 661.97,-557.12"/>
-<text text-anchor="middle" x="575.47" y="-535.42" font-family="Times,serif" font-size="14.00" fill="#314b5f">symfony/console: v7.4.22</text>
+<text text-anchor="middle" x="575.47" y="-535.42" font-family="Times,serif" font-size="14.00" fill="#314b5f">symfony/console: v7.4.24</text>
 </g>
 <!-- bartlett/sarif&#45;php&#45;converters&#45;&gt;symfony/console -->
 <g id="edge26" class="edge">
@@ -262,7 +262,7 @@
 <g id="node16" class="node">
 <title>symfony/deprecation&#45;contracts</title>
 <path fill="#eeeeee" stroke="black" d="M1147.47,-487.12C1147.47,-487.12 881.47,-487.12 881.47,-487.12 875.47,-487.12 869.47,-481.12 869.47,-475.12 869.47,-475.12 869.47,-463.12 869.47,-463.12 869.47,-457.12 875.47,-451.12 881.47,-451.12 881.47,-451.12 1147.47,-451.12 1147.47,-451.12 1153.47,-451.12 1159.47,-457.12 1159.47,-463.12 1159.47,-463.12 1159.47,-475.12 1159.47,-475.12 1159.47,-481.12 1153.47,-487.12 1147.47,-487.12"/>
-<text text-anchor="middle" x="1014.47" y="-465.42" font-family="Times,serif" font-size="14.00" fill="#314b5f">symfony/deprecation&#45;contracts: v3.7.1</text>
+<text text-anchor="middle" x="1014.47" y="-465.42" font-family="Times,serif" font-size="14.00" fill="#314b5f">symfony/deprecation&#45;contracts: v3.8.1</text>
 </g>
 <!-- symfony/console&#45;&gt;symfony/deprecation&#45;contracts -->
 <g id="edge22" class="edge">
@@ -288,7 +288,7 @@
 <g id="node18" class="node">
 <title>symfony/service&#45;contracts</title>
 <path fill="#eeeeee" stroke="black" d="M1130.97,-595.12C1130.97,-595.12 897.97,-595.12 897.97,-595.12 891.97,-595.12 885.97,-589.12 885.97,-583.12 885.97,-583.12 885.97,-571.12 885.97,-571.12 885.97,-565.12 891.97,-559.12 897.97,-559.12 897.97,-559.12 1130.97,-559.12 1130.97,-559.12 1136.97,-559.12 1142.97,-565.12 1142.97,-571.12 1142.97,-571.12 1142.97,-583.12 1142.97,-583.12 1142.97,-589.12 1136.97,-595.12 1130.97,-595.12"/>
-<text text-anchor="middle" x="1014.47" y="-573.42" font-family="Times,serif" font-size="14.00" fill="#314b5f">symfony/service&#45;contracts: v3.7.3</text>
+<text text-anchor="middle" x="1014.47" y="-573.42" font-family="Times,serif" font-size="14.00" fill="#314b5f">symfony/service&#45;contracts: v3.8.1</text>
 </g>
 <!-- symfony/console&#45;&gt;symfony/service&#45;contracts -->
 <g id="edge24" class="edge">
@@ -301,7 +301,7 @@
 <g id="node19" class="node">
 <title>symfony/string</title>
 <path fill="#eeeeee" stroke="black" d="M1095.47,-649.12C1095.47,-649.12 933.47,-649.12 933.47,-649.12 927.47,-649.12 921.47,-643.12 921.47,-637.12 921.47,-637.12 921.47,-625.12 921.47,-625.12 921.47,-619.12 927.47,-613.12 933.47,-613.12 933.47,-613.12 1095.47,-613.12 1095.47,-613.12 1101.47,-613.12 1107.47,-619.12 1107.47,-625.12 1107.47,-625.12 1107.47,-637.12 1107.47,-637.12 1107.47,-643.12 1101.47,-649.12 1095.47,-649.12"/>
-<text text-anchor="middle" x="1014.47" y="-627.42" font-family="Times,serif" font-size="14.00" fill="#314b5f">symfony/string: v7.4.22</text>
+<text text-anchor="middle" x="1014.47" y="-627.42" font-family="Times,serif" font-size="14.00" fill="#314b5f">symfony/string: v7.4.25</text>
 </g>
 <!-- symfony/console&#45;&gt;symfony/string -->
 <g id="edge25" class="edge">
