@@ -1,9 +1,9 @@
 variant = "loose"
 
 [[issues]]
-file = "src/Console/Application.php"
-code = "no-isset"
-message = "Use of the `isset` construct."
+file = "src/Console/ApplicationVersion.php"
+code = "no-boolean-flag-parameter"
+message = "Avoid boolean flag parameters."
 count = 1
 
 [[issues]]
@@ -217,6 +217,12 @@ message = "Class has high complexity."
 count = 1
 
 [[issues]]
+file = "src/Converter/Normalizer/StructArmedNormalizer.php"
+code = "no-isset"
+message = "Use of the `isset` construct."
+count = 1
+
+[[issues]]
 file = "src/Converter/Reporter/PhpCsReport.php"
 code = "excessive-parameter-list"
 message = "Parameter list is too long."
@@ -320,6 +326,12 @@ count = 1
 
 [[issues]]
 file = "src/Converter/Source/RectorSource.php"
+code = "no-empty"
+message = "Use of the `empty` construct."
+count = 1
+
+[[issues]]
+file = "src/Converter/Source/StructArmedSource.php"
 code = "no-empty"
 message = "Use of the `empty` construct."
 count = 1
