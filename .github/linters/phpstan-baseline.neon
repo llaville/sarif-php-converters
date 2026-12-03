@@ -1,7 +1,7 @@
 parameters:
-	ignoreErrors:
-		-
-			message: '#^Method Symfony\\Component\\Console\\Application\:\:__construct\(\) invoked with 3 parameters, 0\-2 required\.$#'
-			identifier: arguments.count
-			count: 1
-			path: ../../src/Console/ApplicationVersion.php
+    ignoreErrors:
+        -
+            message: '#^Method Symfony\\Component\\Console\\Application\:\:__construct\(\) invoked with 3 parameters, 0\-2 required\.$#'
+            identifier: arguments.count
+            count: 1
+            path: ../../src/Console/ApplicationVersion.php
