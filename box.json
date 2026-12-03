@@ -16,6 +16,7 @@
         "vendor-bin/phpmd/",
         "vendor-bin/phpstan/",
         "vendor-bin/rector/",
+        "vendor-bin/structarmed/",
         "vendor-bin/twigcs-fixer/"
     ],
     "files": [
