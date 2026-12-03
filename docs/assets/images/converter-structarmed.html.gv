@@ -157,7 +157,7 @@ digraph {
     <tr><td><table border="0" cellspacing="0" cellpadding="2">
     <tr><td align="left">+ getSupportedFormats() : array</td></tr>
     <tr><td align="left">+ normalize(data, format : string, context : array) : ?ArrayObject</td></tr>
-    <tr><td align="left">– fromJson(data : string, mapping : array) : array</td></tr>
+    <tr><td align="left">– fromJson(data : string) : array</td></tr>
 </table></td></tr>
 </table>>]
     "Bartlett\\Sarif\\Converter\\Normalizer\\AbstractNormalizer" [shape="none" label=<

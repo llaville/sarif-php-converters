@@ -90,6 +90,12 @@ For example:
 |:------------------------------|:---------------:|:------------:|:---------:|
 | Mago [official website][mago] | [mago](mago.md) |   required   |     ❌     |
 
+## Available since v1.19.0
+
+| Converter                     |   User Guide    | Console Tool | Reporting |
+|:--------------------------------------------|:-----------------------------:|:------------:|:----------:|
+| StructArmed [official website][structarmed] | [structarmed](structarmed.md) |   required   |     ❌     |
+
 [composer]: https://github.com/composer/composer
 [ecs]: https://github.com/easy-coding-standard/easy-coding-standard
 [mago]: https://github.com/carthage-software/mago
@@ -100,5 +106,6 @@ For example:
 [phpmd]: https://github.com/phpmd/phpmd
 [phpstan]: https://github.com/phpstan/phpstan
 [rector]: https://github.com/rectorphp/rector
+[structarmed]: https://github.com/boundwize/structarmed
 [twigcs-fixer]: https://github.com/VincentLanglet/Twig-CS-Fixer
 [versionControlProvenance]: https://docs.oasis-open.org/sarif/sarif/v2.1.0/errata01/os/sarif-v2.1.0-errata01-os-complete.html#_Toc141790747

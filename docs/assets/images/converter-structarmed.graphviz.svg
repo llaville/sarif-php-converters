@@ -221,7 +221,7 @@
 <polygon fill="none" stroke="black" points="1030,-869 1030,-914 1521,-914 1521,-869 1030,-869"/>
 <text text-anchor="start" x="1035" y="-902.6" font-family="Verdana" font-size="8.00">+ getSupportedFormats() : array</text>
 <text text-anchor="start" x="1035" y="-889.6" font-family="Verdana" font-size="8.00">+ normalize(data, format : string, context : array) : ?ArrayObject</text>
-<text text-anchor="start" x="1035" y="-876.6" font-family="Verdana" font-size="8.00">– fromJson(data : string, mapping : array) : array</text>
+<text text-anchor="start" x="1035" y="-876.6" font-family="Verdana" font-size="8.00">– fromJson(data : string) : array</text>
 </g>
 <!-- Bartlett\\Sarif\\Converter\\Normalizer\\AbstractNormalizer -->
 <g id="node9" class="node">

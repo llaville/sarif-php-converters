@@ -15,6 +15,7 @@
 | Stable v1.6.x | [![Branch 1.6][Branch_106x-img]][Branch_106x] | [![Minimum PHP Version)][PHPVersion_106x-img]][PHPVersion_106x] | [![Stable Version 1.6][Packagist_106x-img]][Packagist_106x] | [![License 1.6][License_106x-img]][License_106x] | [![Documentation 1.6][Documentation_106x-img]][Documentation_106x] |
 | Stable v1.7.x | [![Branch 1.7][Branch_107x-img]][Branch_107x] | [![Minimum PHP Version)][PHPVersion_107x-img]][PHPVersion_107x] | [![Stable Version 1.7][Packagist_107x-img]][Packagist_107x] | [![License 1.7][License_107x-img]][License_107x] | [![Documentation 1.7][Documentation_107x-img]][Documentation_107x] |
 | Stable v1.8.x | [![Branch 1.8][Branch_108x-img]][Branch_108x] | [![Minimum PHP Version)][PHPVersion_108x-img]][PHPVersion_108x] | [![Stable Version 1.8][Packagist_108x-img]][Packagist_108x] | [![License 1.8][License_108x-img]][License_108x] | [![Documentation 1.8][Documentation_108x-img]][Documentation_108x] |
+| Stable v1.9.x | [![Branch 1.9][Branch_109x-img]][Branch_109x] | [![Minimum PHP Version)][PHPVersion_109x-img]][PHPVersion_109x] | [![Stable Version 1.9][Packagist_109x-img]][Packagist_109x] | [![License 1.9][License_109x-img]][License_109x] | [![Documentation 1.9][Documentation_109x-img]][Documentation_109x] |
 
 [Branch_100x-img]: https://img.shields.io/badge/branch-1.0-orange
 [Branch_100x]: https://github.com/llaville/sarif-php-converters/tree/1.0
@@ -115,6 +116,17 @@
 [Documentation_108x-img]: https://img.shields.io/badge/documentation-v1.8-green
 [Documentation_108x]: https://github.com/llaville/sarif-php-converters/tree/1.8/docs
 
+[Branch_109x-img]: https://img.shields.io/badge/branch-1.9-orange
+[Branch_109x]: https://github.com/llaville/sarif-php-converters/tree/1.9
+[PHPVersion_109x-img]: https://img.shields.io/packagist/php-v/bartlett/sarif-php-converters/1.9.0
+[PHPVersion_109x]: https://www.php.net/supported-versions.php
+[Packagist_109x-img]: https://img.shields.io/badge/packagist-v1.9.0-blue
+[Packagist_109x]: https://packagist.org/packages/bartlett/sarif-php-converters
+[License_109x-img]: https://img.shields.io/packagist/l/bartlett/sarif-php-converters
+[License_109x]: https://github.com/llaville/sarif-php-converters/blob/1.9/LICENSE
+[Documentation_109x-img]: https://img.shields.io/badge/documentation-v1.9-green
+[Documentation_109x]: https://github.com/llaville/sarif-php-converters/tree/1.9/docs
+
 ## Introduction
 
 SARIF, the [Static Analysis Results Interchange Format][sarif-specs], defines a standard format for the output of static analysis tools.
@@ -144,6 +156,7 @@ This library may be considered as a producer on `sarif` report format, for these
 [phpmd]: https://github.com/phpmd/phpmd
 [phpstan]: https://github.com/phpstan/phpstan
 [rector]: https://github.com/rectorphp/rector
+[structarmed]: https://github.com/boundwize/structarmed
 [twigcs-fixer]: https://github.com/VincentLanglet/Twig-CS-Fixer
 
 | Project                             | Version | SARIF | Checkstyle | JUnit | CodeClimate<br/>GitLab | GitHub |                     Output Format Support                      |
@@ -159,6 +172,7 @@ This library may be considered as a producer on `sarif` report format, for these
 | [PHP Mess Detector][phpmd]          |  3.0.0  |   ✅   |     ✅      |   ❌   |           ✅            |   ✅    |       xml,text,html,json,github,gitlab,sarif,checkstyle        |
 | [PHPStan][phpstan]                  |  2.2.x  |  (✅)  |     ✅      |   ✅   |           ✅            |   ✅    | table,raw,checkstyle,json,junit,github,gitlab,teamcity,(sarif) |
 | [Rector][rector]                    |  2.5.9  |   ❌   |     ❌      |   ✅   |           ✅            |   ✅    |                console,json,junit,gitlab,github                |
+| [StructArmed][structarmed]          |  0.22.x |   ❌   |     ❌      |   ❌   |           ❌            |   ✅    |                console,json,github,summary                |
 | [Twig-CS-Fixer][twigcs-fixer]       |  4.4.x  |   ❌   |     ✅      |   ✅   |           ❌            |   ✅    |               null,text,checkstyle,junit,github                |
 
 Legend :
@@ -169,8 +183,8 @@ Legend :
 
 ## Documentation
 
-All the documentation is available on [website](https://llaville.github.io/sarif-php-converters/1.8),
-generated from the [docs](https://github.com/llaville/sarif-php-converters/tree/1.8/docs) folder.
+All the documentation is available on [website](https://llaville.github.io/sarif-php-converters/1.9),
+generated from the [docs](https://github.com/llaville/sarif-php-converters/tree/1.9/docs) folder.
 
 [sca]: https://owasp.org/www-community/controls/Static_Code_Analysis
 [sarif-specs]: https://docs.oasis-open.org/sarif/sarif/v2.1.0/sarif-v2.1.0.html
