@@ -14,6 +14,7 @@ namespace Bartlett\Sarif\Converter\Normalizer;
 use Bartlett\Sarif\Contract\NormalizerInterface;
 
 use ArrayObject;
+use JsonException;
 
 use function array_unique;
 use function json_decode;
@@ -22,7 +23,7 @@ use function sprintf;
 use const JSON_THROW_ON_ERROR;
 
 /**
- * extends AbstractNormalizer<AnalysisResult>
+ * @extends AbstractNormalizer<string>
  * @author Laurent Laville
  * @since Release 1.19.0
  */
@@ -38,7 +39,7 @@ final class StructArmedNormalizer extends AbstractNormalizer
     }
 
     /**
-     * @throws \JsonException
+     * @throws JsonException
      */
     public function normalize($data, string $format, array $context): ?ArrayObject
     {
@@ -46,14 +47,14 @@ final class StructArmedNormalizer extends AbstractNormalizer
             return null;
         }
 
-        return new ArrayObject($this->fromJson($data, $mapping = []));
+        return new ArrayObject($this->fromJson($data));
     }
 
     /**
      * @return array<string, mixed>
-     * @throws \JsonException
+     * @throws JsonException
      */
-    private function fromJson(string $data, array $mapping): array
+    private function fromJson(string $data): array
     {
         // $data is already JSON encoded
         $collected = json_decode($data, true, 512, JSON_THROW_ON_ERROR);
