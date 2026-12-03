@@ -10,22 +10,22 @@
 <title>%3</title>
 <g id="clust1" class="cluster">
 <title>cluster_0</title>
-<polygon fill="BurlyWood" stroke="black" points="8,-232 8,-960 664,-960 664,-232 8,-232"/>
+<polygon fill="transparent" stroke="black" points="8,-232 8,-960 664,-960 664,-232 8,-232"/>
 <text text-anchor="middle" x="336" y="-944.8" font-family="Times,serif" font-size="14.00">Bartlett\Sarif\Converter</text>
 </g>
 <g id="clust2" class="cluster">
 <title>cluster_1</title>
-<polygon fill="LightSkyBlue" stroke="black" points="79,-8 79,-224 1607,-224 1607,-8 79,-8"/>
+<polygon fill="transparent" stroke="black" points="79,-8 79,-224 1607,-224 1607,-8 79,-8"/>
 <text text-anchor="middle" x="843" y="-208.8" font-family="Times,serif" font-size="14.00">Bartlett\Sarif\Contract</text>
 </g>
 <g id="clust3" class="cluster">
 <title>cluster_2</title>
-<polygon fill="Bisque" stroke="black" points="672,-446.5 672,-973 1014,-973 1014,-446.5 672,-446.5"/>
+<polygon fill="transparent" stroke="black" points="672,-446.5 672,-973 1014,-973 1014,-446.5 672,-446.5"/>
 <text text-anchor="middle" x="843" y="-957.8" font-family="Times,serif" font-size="14.00">Bartlett\Sarif\Converter\Source</text>
 </g>
 <g id="clust4" class="cluster">
 <title>cluster_3</title>
-<polygon fill="Bisque" stroke="black" points="1026,-443.5 1026,-973 1348,-973 1348,-443.5 1026,-443.5"/>
+<polygon fill="transparent" stroke="black" points="1026,-443.5 1026,-973 1348,-973 1348,-443.5 1026,-443.5"/>
 <text text-anchor="middle" x="1187" y="-957.8" font-family="Times,serif" font-size="14.00">Bartlett\Sarif\Converter\Normalizer</text>
 </g>
 <g id="clust5" class="cluster">
