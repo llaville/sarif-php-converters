@@ -50,6 +50,6 @@ return (new PhpCsFixer\Config())
     // default source code to scan
     ->setFinder(
         PhpCsFixer\Finder::create()
-            ->in([$projectDir . '/src/', $projectDir . '/tests/'])
+            ->in([$projectDir . '/src/', $projectDir . '/tests/',  $projectDir . '/resources/'])
     )
 ;

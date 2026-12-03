@@ -1,12 +1,12 @@
-<?php declare(strict_types=1);
+<?php
+
+declare(strict_types=1);
+
 /**
  * This file is part of the Sarif-PHP-Converters package.
  *
  * For the full copyright and license information, please view the LICENSE
  * file that was distributed with this source code.
- *
- * @author Laurent Laville
- * @since Release 1.0.0
  */
 
 use Bartlett\GraphUml\Generator\GraphVizGenerator;
@@ -19,6 +19,11 @@ use Symfony\Component\Console\Input\ArrayInput;
 use Symfony\Component\Console\Output\NullOutput;
 
 require_once dirname(__DIR__) . '/autoload.php';
+
+/**
+ * @author Laurent Laville
+ * @since Release 1.0.0
+ */
 
 $umlWriter = dirname(__DIR__) . '/vendor-bin/umlwriter/vendor/autoload.php';
 if (!file_exists($umlWriter) || !class_exists(GeneratorFactory::class)) {

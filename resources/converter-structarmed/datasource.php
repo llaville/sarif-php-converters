@@ -9,15 +9,19 @@ declare(strict_types=1);
  * file that was distributed with this source code.
  */
 
+use Bartlett\Sarif\Converter\Normalizer\StructArmedNormalizer;
+use Bartlett\Sarif\Converter\Source\StructArmedSource;
+use Bartlett\Sarif\Converter\StructArmedConverter;
+
 /**
  * @author Laurent Laville
  * @since Release 1.19.0
  */
 return function (): Generator {
     $classes = [
-        \Bartlett\Sarif\Converter\StructArmedConverter::class,
-        \Bartlett\Sarif\Converter\Source\StructArmedSource::class,
-        \Bartlett\Sarif\Converter\Normalizer\StructArmedNormalizer::class,
+        StructArmedConverter::class,
+        StructArmedSource::class,
+        StructArmedNormalizer::class,
     ];
     foreach ($classes as $class) {
         yield $class;
