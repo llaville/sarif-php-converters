@@ -27,6 +27,8 @@
 > Since release 1.7.0 of `bartlett/sarif-php-converters`, to avoid BC breaks,
 > ECS versions supported is limited to 13.2.19
 
+<!-- admonition separator -->
+
 > [!WARNING]
 > We do not support anymore ECS. The converter is now outdated, but still functional.
 
